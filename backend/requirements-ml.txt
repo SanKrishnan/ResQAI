@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+pydantic-settings
+python-dotenv
+email-validator
+python-jose[cryptography]
+pwdlib[argon2]
+pandas
+python-multipart
+psycopg2-binary
+torch
+transformers
+indictranstoolkit
+sentencepiece
