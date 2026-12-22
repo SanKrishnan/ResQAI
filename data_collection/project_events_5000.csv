@@ -1,0 +1,770 @@
+event_id,event_name,event_type,magnitude,magnitude_type,latitude,longitude,depth_km,event_date,event_time_utc,event_url
+usp000g2cn,"37 km E of Darlawn, India",earthquake,4.1,mb,24.041,93.295,35.0,2008-03-26,1206506327520,https://earthquake.usgs.gov/earthquakes/eventpage/usp000g2cn
+usp000g31z,"36 km NNE of Hoj?i, India",earthquake,4.3,mb,26.312,92.982,45.6,2008-04-03,1207249528120,https://earthquake.usgs.gov/earthquakes/eventpage/usp000g31z
+usp000g35y,"16 km ESE of Kishtw?r, India",earthquake,3.5,mb,33.238,75.922,65.2,2008-04-05,1207423684600,https://earthquake.usgs.gov/earthquakes/eventpage/usp000g35y
+usp000g39n,"19 km SSE of Bhach?u, India",earthquake,3.8,mb,23.147,70.445,10.0,2008-04-07,1207558853080,https://earthquake.usgs.gov/earthquakes/eventpage/usp000g39n
+usp000g3dn,"27 km WSW of Amritsar, India",earthquake,3.3,mb,31.49,74.633,49.4,2008-04-09,1207706925180,https://earthquake.usgs.gov/earthquakes/eventpage/usp000g3dn
+usp000g40v,"14 km NNE of Uri, India",earthquake,3.4,mb,34.208,74.094,61.8,2008-04-15,1208295246840,https://earthquake.usgs.gov/earthquakes/eventpage/usp000g40v
+usp000g449,"22 km SSW of Morigaon, India",earthquake,4.6,mb,26.07,92.244,43.8,2008-04-17,1208394744330,https://earthquake.usgs.gov/earthquakes/eventpage/usp000g449
+usp000g5jw,"24 km E of Dispur, India",earthquake,3.6,mb,26.1,92.046,35.0,2008-05-05,1210016510560,https://earthquake.usgs.gov/earthquakes/eventpage/usp000g5jw
+usp000g5hm,"13 km N of Uri, India",earthquake,3.9,mb,34.198,74.042,35.0,2008-05-05,1209957631030,https://earthquake.usgs.gov/earthquakes/eventpage/usp000g5hm
+usp000g5zr,"38 km ENE of Bhadarw?h, India",earthquake,4.4,mb,33.06,76.116,44.7,2008-05-10,1210401355860,https://earthquake.usgs.gov/earthquakes/eventpage/usp000g5zr
+usp000g5zm,"51 km NE of Bomdila, India",earthquake,4.3,mb,27.622,92.758,67.5,2008-05-10,1210399136470,https://earthquake.usgs.gov/earthquakes/eventpage/usp000g5zm
+usp000g6mc,"22 km NW of Rang?p?ra, India",earthquake,3.5,mb,27.001,92.536,106.1,2008-05-13,1210711494320,https://earthquake.usgs.gov/earthquakes/eventpage/usp000g6mc
+usp000g7c3,"22 km NNW of Dalhousie, India",earthquake,3.8,mb,32.731,75.825,35.0,2008-05-20,1211326938470,https://earthquake.usgs.gov/earthquakes/eventpage/usp000g7c3
+usp000g7kp,"22 km NE of Kishtw?r, India",earthquake,3.4,mb,33.438,75.955,11.5,2008-05-23,1211577445250,https://earthquake.usgs.gov/earthquakes/eventpage/usp000g7kp
+usp000g82u,"5 km NW of Chamba, India",earthquake,3.5,mb,32.586,76.087,45.9,2008-05-29,1212100241190,https://earthquake.usgs.gov/earthquakes/eventpage/usp000g82u
+usp000g81k,"14 km NNE of North Guw?h?ti, India",earthquake,4.5,mb,26.308,91.791,45.5,2008-05-29,1212057286710,https://earthquake.usgs.gov/earthquakes/eventpage/usp000g81k
+usp000g8rc,"2 km W of Buddh Gaya, India",earthquake,3.8,mb,24.702,84.964,11.4,2008-06-06,1212786993880,https://earthquake.usgs.gov/earthquakes/eventpage/usp000g8rc
+usp000g8zs,"84 km NW of Ziro, India",earthquake,4.3,mb,28.218,93.346,31.8,2008-06-09,1213000031200,https://earthquake.usgs.gov/earthquakes/eventpage/usp000g8zs
+usp000g9f8,"35 km NNW of P?sigh?t, India",earthquake,4.1,mb,28.379,95.245,10.0,2008-06-13,1213355764110,https://earthquake.usgs.gov/earthquakes/eventpage/usp000g9f8
+usp000g9qn,"51 km NNE of Chamba, India",earthquake,4.3,mb,32.97,76.371,36.3,2008-06-15,1213527721990,https://earthquake.usgs.gov/earthquakes/eventpage/usp000g9qn
+usp000gbcv,"23 km NE of Kishtw?r, India",earthquake,3.5,mb,33.467,75.942,56.6,2008-07-05,1215253708390,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gbcv
+usp000gbyp,"41 km ENE of Muzaffar?b?d, Pakistan",earthquake,3.7,mb,34.528,73.886,35.0,2008-07-12,1215856015600,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gbyp
+usp000gcrk,"99 km NNE of P?sigh?t, India",earthquake,4.1,mb,28.836,95.845,39.1,2008-07-20,1216595197570,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gcrk
+usp000gcp4,"191 km N of Bamboo Flat, India",earthquake,3.8,mb,13.417,92.906,22.5,2008-07-20,1216528088260,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gcp4
+usp000gcv1,"33 km NW of Chur?ch?ndpur, India",earthquake,3.8,mb,24.56,93.454,52.9,2008-07-22,1216693248620,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gcv1
+usp000gddk,"6 km NNW of Rahimatpur, India",earthquake,4.5,mb,17.644,74.166,45.0,2008-07-29,1217358659640,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gddk
+usp000gek6,"40 km WNW of Dh?rchula, India",earthquake,3.9,mb,30.041,80.161,42.5,2008-08-13,1218638948260,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gek6
+usp000geu4,"18 km NNE of Chhutmalpur, India",earthquake,3.8,mb,30.185,77.836,10.0,2008-08-16,1218914172330,https://earthquake.usgs.gov/earthquakes/eventpage/usp000geu4
+usp000gf0e,"35 km NE of B?geshwar, India",earthquake,4.2,mb,30.077,80.013,15.5,2008-08-19,1219143266720,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gf0e
+usp000gf94,"42 km NE of B?ndarban, Bangladesh",earthquake,4.7,mb,22.447,92.537,46.7,2008-08-22,1219428414390,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gf94
+usp000gfp1,"42 km WSW of Bomdila, India",earthquake,4.2,mb,27.149,92.012,50.7,2008-08-27,1219815318100,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gfp1
+usp000ggda,"50 km NNW of Dh?rchula, India",earthquake,5.0,mwc,30.279,80.349,10.0,2008-09-04,1220532791290,https://earthquake.usgs.gov/earthquakes/eventpage/usp000ggda
+usp000gh26,"24 km E of Chamba, India",earthquake,3.9,mb,32.581,76.381,23.6,2008-09-14,1221430290150,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gh26
+usp000gh63,"7 km NNE of P?tan, India",earthquake,5.0,mb,17.438,73.915,10.0,2008-09-16,1221601634540,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gh63
+usp000gjcs,"12 km SSW of Dh?ri, India",earthquake,3.8,mb,21.223,70.995,10.0,2008-10-05,1223206422910,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gjcs
+usp000gkrq,"11 km E of Banj?r, India",earthquake,4.5,mb,31.655,77.465,17.1,2008-10-21,1224601750500,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gkrq
+usp000gmz9,"113 km ENE of Thang, India",earthquake,3.6,mb,35.291,77.96,39.2,2008-11-05,1225852374840,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gmz9
+usp000gn42,"20 km S of Hoj?i, India",earthquake,3.9,mb,25.817,92.847,50.8,2008-11-07,1226017747400,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gn42
+usp000gn8d,"14 km NNE of Durgapur, India",earthquake,4.2,mb,23.636,87.36,10.0,2008-11-08,1226163097950,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gn8d
+usp000gnnh,"63 km NNE of Bomdila, India",earthquake,3.7,mb,27.747,92.777,81.7,2008-11-14,1226636772120,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gnnh
+usp000gp0p,"Tripura, India region",earthquake,3.6,mb,23.981,91.587,35.0,2008-11-18,1227050126230,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gp0p
+usp000gp49,"54 km NW of B?ram?la, India",earthquake,3.6,mb,34.615,74.003,73.7,2008-11-20,1227211322370,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gp49
+usp000gpsw,"22 km WNW of Gyalshing, India",earthquake,5.2,mb,27.373,88.051,24.7,2008-12-02,1228194702030,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gpsw
+usp000gqku,"66 km ENE of Yairipok, India",earthquake,4.0,mb,24.899,94.656,79.6,2008-12-14,1229273688910,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gqku
+usp000grdq,"10 km S of Gangtok, India",earthquake,4.8,mb,27.235,88.631,49.2,2008-12-25,1230164796210,https://earthquake.usgs.gov/earthquakes/eventpage/usp000grdq
+usp000grp7,"79 km NNW of Hayuliang, India",earthquake,3.7,mb,28.684,96.117,41.6,2008-12-28,1230438435840,https://earthquake.usgs.gov/earthquakes/eventpage/usp000grp7
+usp000gs4n,"26 km ESE of Sendhwa, India",earthquake,4.1,mb,21.585,75.332,10.0,2009-01-04,1231046406550,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gs4n
+usp000gs72,"10 km NE of Nagarukhra, India",earthquake,4.2,mb,23.011,88.706,35.0,2009-01-05,1231139050330,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gs72
+usp000gsat,"57 km NE of Bomdila, India",earthquake,4.7,mb,27.692,92.756,19.7,2009-01-07,1231324026710,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gsat
+usp000gsdg,"61 km ENE of Sar?han, India",earthquake,4.2,mb,31.807,78.343,28.2,2009-01-09,1231504820960,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gsdg
+usp000gt9r,"41 km NE of Dharamsala, India",earthquake,3.9,mb,32.528,76.564,36.1,2009-01-31,1233371239800,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gt9r
+usp000guc8,"21 km SE of Zunheboto, India",earthquake,4.8,mb,25.836,94.67,33.0,2009-02-24,1235497576120,https://earthquake.usgs.gov/earthquakes/eventpage/usp000guc8
+usp000guda,"2 km W of Serchh?p, India",earthquake,4.5,mb,23.291,92.82,35.0,2009-02-25,1235605895040,https://earthquake.usgs.gov/earthquakes/eventpage/usp000guda
+usp000gveb,"19 km SSE of Ch??b?sa, India",earthquake,4.1,mb,22.399,85.903,10.0,2009-03-26,1238042651650,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gveb
+usp000gvy3,"29 km NNW of Jaisalmer, India",earthquake,5.1,mwc,27.143,70.749,44.3,2009-04-09,1239241618260,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gvy3
+usp000gwjv,"9 km W of Pal?sb?ri, India",earthquake,4.4,mb,26.112,91.446,37.8,2009-04-25,1240669768110,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gwjv
+usp000gxap,"12 km S of Kishtw?r, India",earthquake,4.9,mb,33.198,75.787,20.8,2009-05-19,1242761388900,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gxap
+usp000gxu6,"8 km ESE of Khawhai, India",earthquake,4.3,mb,23.356,93.21,45.3,2009-06-03,1244054579810,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gxu6
+usp000gxv3,"41 km N of Chamba, India",earthquake,3.8,mb,32.931,76.177,10.0,2009-06-04,1244123457680,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gxv3
+usp000gyfn,"13 km SE of Lumding Railway Colony, India",earthquake,4.3,mb,25.668,93.276,32.8,2009-06-22,1245677180520,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gyfn
+usp000gyzc,"30 km SE of Kakching, India",earthquake,4.1,mb,24.286,94.176,52.0,2009-07-06,1246874126030,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gyzc
+usp000gzck,"33 km WNW of Kyelang, India",earthquake,4.6,mb,32.716,76.709,35.0,2009-07-17,1247828872400,https://earthquake.usgs.gov/earthquakes/eventpage/usp000gzck
+usp000h0n0,"9 km N of Dhing, India",earthquake,5.0,mb,26.556,92.47,10.0,2009-08-19,1250678713870,https://earthquake.usgs.gov/earthquakes/eventpage/usp000h0n0
+usp000h18d,"10 km NNE of K?ndla, India",earthquake,4.0,mb,23.123,70.249,10.0,2009-09-05,1252132803570,https://earthquake.usgs.gov/earthquakes/eventpage/usp000h18d
+usp000h1r8,"Uttaranchal, India",earthquake,5.0,mb,30.879,79.057,52.3,2009-09-21,1253526230990,https://earthquake.usgs.gov/earthquakes/eventpage/usp000h1r8
+usp000h29z,"19 km NNE of B?geshwar, India",earthquake,4.8,mb,29.996,79.849,36.1,2009-10-03,1254547258720,https://earthquake.usgs.gov/earthquakes/eventpage/usp000h29z
+usp000h3gw,"47 km NNE of Bhuj, India",earthquake,4.4,mb,23.65,69.843,10.0,2009-10-28,1256737210480,https://earthquake.usgs.gov/earthquakes/eventpage/usp000h3gw
+usp000h3j9,"13 km NNE of Goshaingaon, India",earthquake,4.8,mb,26.548,90.018,30.4,2009-10-29,1256846221280,https://earthquake.usgs.gov/earthquakes/eventpage/usp000h3j9
+usp000h41t,"25 km NW of Malk?pur, India",earthquake,4.3,mb,17.056,73.747,10.0,2009-11-14,1258205674490,https://earthquake.usgs.gov/earthquakes/eventpage/usp000h41t
+usp000h41s,"21 km NNW of Malk?pur, India",earthquake,4.8,mwc,17.089,73.828,10.0,2009-11-14,1258203814710,https://earthquake.usgs.gov/earthquakes/eventpage/usp000h41s
+usp000h44w,"Arunachal Pradesh, India",earthquake,4.7,mb,27.647,92.823,44.4,2009-11-17,1258479580380,https://earthquake.usgs.gov/earthquakes/eventpage/usp000h44w
+usp000h4zx,"17 km SSW of M?khjan, India",earthquake,4.3,mb,17.123,73.45,10.0,2009-12-12,1260654902120,https://earthquake.usgs.gov/earthquakes/eventpage/usp000h4zx
+usp000h4zp,"26 km SE of M?khjan, India",earthquake,4.4,mb,17.11,73.69,10.0,2009-12-12,1260635141770,https://earthquake.usgs.gov/earthquakes/eventpage/usp000h4zp
+usp000h4zh,"29 km NW of Malk?pur, India",earthquake,4.8,mwc,17.134,73.773,10.0,2009-12-12,1260618685780,https://earthquake.usgs.gov/earthquakes/eventpage/usp000h4zh
+usp000h5zu,"22 km S of Koynanagar, India",earthquake,4.2,mb,17.2,73.73,10.0,2010-01-12,1263288330550,https://earthquake.usgs.gov/earthquakes/eventpage/usp000h5zu
+usp000h7ce,"49 km NE of Bomdila, India",earthquake,4.2,mb,27.605,92.747,48.2,2010-02-16,1266353881490,https://earthquake.usgs.gov/earthquakes/eventpage/usp000h7ce
+usp000h7jy,"36 km NE of B?geshwar, India",earthquake,4.6,mb,30.069,80.034,10.0,2010-02-22,1266859425140,https://earthquake.usgs.gov/earthquakes/eventpage/usp000h7jy
+usp000h7kn,"Assam-Nagaland-Manipur region, India",earthquake,4.7,mb,25.818,93.282,53.9,2010-02-23,1266908145560,https://earthquake.usgs.gov/earthquakes/eventpage/usp000h7kn
+usp000h7n5,"30 km ENE of Hoj?i, India",earthquake,4.0,mb,26.062,93.156,52.8,2010-02-24,1267022611880,https://earthquake.usgs.gov/earthquakes/eventpage/usp000h7n5
+usp000h9aw,"47 km NE of Pahlg?m, India",earthquake,4.7,mb,34.292,75.71,56.6,2010-03-13,1268498707000,https://earthquake.usgs.gov/earthquakes/eventpage/usp000h9aw
+usp000h9c9,"4 km ENE of Gagret, India",earthquake,4.5,mb,31.677,76.105,30.0,2010-03-14,1268549601790,https://earthquake.usgs.gov/earthquakes/eventpage/usp000h9c9
+usp000h9w9,"4 km ESE of Bijbehara, India",earthquake,4.2,mb,33.78,75.151,39.8,2010-03-23,1269338396620,https://earthquake.usgs.gov/earthquakes/eventpage/usp000h9w9
+usp000hc68,"37 km NE of B?geshwar, India",earthquake,4.5,mb,30.099,80.026,35.5,2010-05-01,1272753389370,https://earthquake.usgs.gov/earthquakes/eventpage/usp000hc68
+usp000hc9a,"12 km NNE of Narendranagar, India",earthquake,4.0,mb,30.27,78.314,13.5,2010-05-03,1272906908000,https://earthquake.usgs.gov/earthquakes/eventpage/usp000hc9a
+usp000hd9n,"10 km SE of Rohru, India",earthquake,5.0,mb,31.135,77.839,18.8,2010-05-28,1275031502580,https://earthquake.usgs.gov/earthquakes/eventpage/usp000hd9n
+usp000hdk2,"49 km E of Kishtw?r, India",earthquake,4.5,mb,33.243,76.297,35.0,2010-06-04,1275652690100,https://earthquake.usgs.gov/earthquakes/eventpage/usp000hdk2
+usp000hed7,"9 km WNW of Dh?rchula, India",earthquake,5.2,mb,29.872,80.428,16.3,2010-06-22,1277248450840,https://earthquake.usgs.gov/earthquakes/eventpage/usp000hed7
+usp000hevm,"13 km W of Dh?rchula, India",earthquake,4.7,mb,29.854,80.375,11.6,2010-07-04,1278210959130,https://earthquake.usgs.gov/earthquakes/eventpage/usp000hevm
+usp000hez9,"11 km W of Dh?rchula, India",earthquake,5.0,mwc,29.841,80.397,32.8,2010-07-06,1278443305870,https://earthquake.usgs.gov/earthquakes/eventpage/usp000hez9
+usp000heym,"52 km NNE of Bomdila, India",earthquake,4.3,mb,27.682,92.674,69.7,2010-07-06,1278408704090,https://earthquake.usgs.gov/earthquakes/eventpage/usp000heym
+usp000hf3c,"30 km NNW of B?geshwar, India",earthquake,4.6,mb,30.075,79.608,13.1,2010-07-10,1278731778770,https://earthquake.usgs.gov/earthquakes/eventpage/usp000hf3c
+usp000hj3a,"106 km E of Leh, India",earthquake,4.1,mb,34.124,78.735,67.9,2010-08-14,1281755297630,https://earthquake.usgs.gov/earthquakes/eventpage/usp000hj3a
+usp000hk1r,"7 km S of H?rij, India",earthquake,4.0,mb,23.625,71.898,10.0,2010-09-02,1283396946700,https://earthquake.usgs.gov/earthquakes/eventpage/usp000hk1r
+usp000hkjm,"22 km N of Tura, India",earthquake,4.5,mb,25.72,90.205,22.3,2010-09-11,1284188529110,https://earthquake.usgs.gov/earthquakes/eventpage/usp000hkjm
+usp000hkjd,"19 km E of Anantnag, India",earthquake,4.7,mb,33.718,75.368,25.8,2010-09-11,1284174640870,https://earthquake.usgs.gov/earthquakes/eventpage/usp000hkjd
+usp000hp7v,"31 km NW of B?ram?la, India",earthquake,4.4,mb,34.388,74.081,70.9,2010-11-07,1289101226820,https://earthquake.usgs.gov/earthquakes/eventpage/usp000hp7v
+usp000hpbm,"20 km ENE of S?dri, India",earthquake,4.6,mb,25.23,73.649,13.5,2010-11-09,1289342780170,https://earthquake.usgs.gov/earthquakes/eventpage/usp000hpbm
+usp000hpsm,"20 km WSW of Shi Yomi, India",earthquake,4.6,mb,28.469,94.174,35.6,2010-11-17,1289968635670,https://earthquake.usgs.gov/earthquakes/eventpage/usp000hpsm
+usp000hqu1,"29 km E of Lakhipur, India",earthquake,4.8,mb,24.792,93.304,47.4,2010-12-12,1292118006960,https://earthquake.usgs.gov/earthquakes/eventpage/usp000hqu1
+usp000hs8t,"55 km E of Shillong, India",earthquake,4.1,mb,25.488,92.432,29.8,2010-12-29,1293631437700,https://earthquake.usgs.gov/earthquakes/eventpage/usp000hs8t
+usp000htpt,"20 km ENE of Aizawl, India",earthquake,4.1,mb,23.811,92.9,10.0,2011-01-27,1296108640930,https://earthquake.usgs.gov/earthquakes/eventpage/usp000htpt
+usp000hu9w,"9 km SSW of Gyalshing, India",earthquake,4.0,mb,27.215,88.211,46.2,2011-02-10,1297309904230,https://earthquake.usgs.gov/earthquakes/eventpage/usp000hu9w
+usp000hvd7,"53 km SE of Chur?ch?ndpur, India",earthquake,4.4,mb,23.946,93.989,63.3,2011-03-06,1299370704470,https://earthquake.usgs.gov/earthquakes/eventpage/usp000hvd7
+usp000j08n,"15 km ENE of Aizawl, India",earthquake,4.1,mb,23.772,92.866,38.1,2011-04-19,1303220377350,https://earthquake.usgs.gov/earthquakes/eventpage/usp000j08n
+usp000j0mz,"10 km SSE of H?flong, India",earthquake,4.4,mb,25.076,93.044,60.1,2011-04-26,1303837235530,https://earthquake.usgs.gov/earthquakes/eventpage/usp000j0mz
+usp000j0qe,"46 km S of Padam, India",earthquake,4.2,mb,33.047,76.817,10.0,2011-04-28,1303984382500,https://earthquake.usgs.gov/earthquakes/eventpage/usp000j0qe
+usp000j0yk,"8 km NNW of Barjala, India",earthquake,4.0,mb,23.686,91.321,10.0,2011-05-03,1304433540160,https://earthquake.usgs.gov/earthquakes/eventpage/usp000j0yk
+usp000j10a,"53 km N of Dh?rchula, India",earthquake,4.6,mb,30.323,80.433,25.4,2011-05-04,1304542639260,https://earthquake.usgs.gov/earthquakes/eventpage/usp000j10a
+usp000j24a,"26 km N of Kar?mganj, India",earthquake,4.1,mb,25.102,92.307,47.0,2011-05-24,1306206862990,https://earthquake.usgs.gov/earthquakes/eventpage/usp000j24a
+usp000j3fb,"22 km NNW of P?palkoti, India",earthquake,4.9,mb,30.61,79.338,14.3,2011-06-20,1308551238430,https://earthquake.usgs.gov/earthquakes/eventpage/usp000j3fb
+usp000j3m2,"13 km ENE of R?n?r B?z?r, India",earthquake,4.4,mb,23.887,91.484,35.0,2011-06-23,1308832779910,https://earthquake.usgs.gov/earthquakes/eventpage/usp000j3m2
+usp000j4xa,"104 km NNE of Sarupathar, India",earthquake,4.4,mb,27.123,97.061,35.0,2011-07-14,1310683690830,https://earthquake.usgs.gov/earthquakes/eventpage/usp000j4xa
+usp000j5mm,"21 km E of Kishtw?r, India",earthquake,4.5,mb,33.32,75.998,33.3,2011-07-28,1311878555260,https://earthquake.usgs.gov/earthquakes/eventpage/usp000j5mm
+usp000j6d7,"10 km WNW of Bhach?u, India",earthquake,4.3,mb,23.321,70.242,10.0,2011-08-13,1313204352930,https://earthquake.usgs.gov/earthquakes/eventpage/usp000j6d7
+usp000j6w9,"41 km S of Padam, India",earthquake,5.1,mb,33.095,76.858,14.6,2011-08-23,1314062576280,https://earthquake.usgs.gov/earthquakes/eventpage/usp000j6w9
+usp000j7rt,"6 km NE of Pitampura, India",earthquake,4.3,mb,28.724,77.189,10.0,2011-09-07,1315418298700,https://earthquake.usgs.gov/earthquakes/eventpage/usp000j7rt
+usp000j88t,"28 km NNW of Nongstoin, India",earthquake,4.0,mb,25.759,91.178,37.1,2011-09-18,1316373654830,https://earthquake.usgs.gov/earthquakes/eventpage/usp000j88t
+usp000j88g,"14 km NNW of Singtam, India",earthquake,4.7,mb,27.353,88.452,28.2,2011-09-18,1316354059630,https://earthquake.usgs.gov/earthquakes/eventpage/usp000j88g
+usp000j88d,"6 km E of Mangan, India",earthquake,4.8,mb,27.52,88.583,40.1,2011-09-18,1316351520350,https://earthquake.usgs.gov/earthquakes/eventpage/usp000j88d
+usp000j88b,"43 km NW of Mangan, India",earthquake,6.9,mww,27.73,88.155,50.0,2011-09-18,1316349651830,https://earthquake.usgs.gov/earthquakes/eventpage/usp000j88b
+usp000j894,"11 km NW of Umarga, India",earthquake,4.0,mb,17.92,76.564,10.0,2011-09-19,1316393523990,https://earthquake.usgs.gov/earthquakes/eventpage/usp000j894
+usp000j8f8,"21 km S of Kakching, India",earthquake,4.4,mb,24.307,93.994,56.4,2011-09-23,1316784199430,https://earthquake.usgs.gov/earthquakes/eventpage/usp000j8f8
+usp000j8gq,"7 km WNW of Pahlg?m, India",earthquake,4.2,mb,34.042,75.249,61.0,2011-09-24,1316877694660,https://earthquake.usgs.gov/earthquakes/eventpage/usp000j8gq
+usp000j9m2,"15 km SE of Mendarda, India",earthquake,5.1,mwc,21.211,70.533,10.0,2011-10-20,1319131114170,https://earthquake.usgs.gov/earthquakes/eventpage/usp000j9m2
+usp000j9nb,"28 km NE of Yairipok, India",earthquake,4.5,mb,24.884,94.211,65.9,2011-10-21,1319208036320,https://earthquake.usgs.gov/earthquakes/eventpage/usp000j9nb
+usp000j9qr,"9 km ESE of Bhadarw?h, India",earthquake,4.2,mb,32.939,75.811,10.0,2011-10-22,1319317659230,https://earthquake.usgs.gov/earthquakes/eventpage/usp000j9qr
+usp000ja2s,"22 km SW of Chur?ch?ndpur, India",earthquake,4.7,mb,24.19,93.516,35.0,2011-10-29,1319874697070,https://earthquake.usgs.gov/earthquakes/eventpage/usp000ja2s
+usp000ja25,"15 km NNE of Gangtok, India",earthquake,3.5,ml,27.449,88.684,10.0,2011-10-29,1319849035140,https://earthquake.usgs.gov/earthquakes/eventpage/usp000ja25
+usp000jcwj,"18 km ESE of Amarpur, India",earthquake,4.6,mb,23.472,91.834,27.8,2012-01-01,1325385321110,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jcwj
+usp000jd1d,"11 km SSE of Shup?yan, India",earthquake,4.2,mb,33.624,74.892,22.8,2012-01-04,1325694685020,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jd1d
+usp000jerg,"20 km NNE of Barkot, India",earthquake,5.1,mb,30.986,78.282,6.2,2012-02-09,1328815050550,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jerg
+usp000jet4,"5 km N of Wokha, India",earthquake,4.8,mb,26.146,94.253,52.3,2012-02-10,1328901001850,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jet4
+usp000jesw,"5 km S of Wokha, India",earthquake,4.3,mb,26.046,94.248,42.6,2012-02-10,1328888717090,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jesw
+usp000jfth,"11 km SSE of Rohtak, India",earthquake,5.1,mb,28.809,76.649,10.0,2012-03-05,1330933264530,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jfth
+usp000jfwp,"64 km NNE of Sar?han, India",earthquake,4.3,mb,32.029,78.109,55.6,2012-03-07,1331126303400,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jfwp
+usp000jgw0,"17 km W of Kishanganj, India",earthquake,5.0,mb,26.087,87.777,28.8,2012-03-27,1332891612600,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jgw0
+usp000jhxg,"11 km ESE of M?khjan, India",earthquake,4.4,mb,17.247,73.601,10.0,2012-04-14,1334381259580,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jhxg
+usp000jhx2,"11 km SE of Bhach?u, India",earthquake,4.0,mb,23.239,70.439,10.0,2012-04-14,1334373779690,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jhx2
+usp000jjvy,"7 km W of Morigaon, India",earthquake,4.2,mb,26.252,92.274,35.0,2012-05-01,1335912192350,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jjvy
+usp000jk0a,"9 km ENE of Duli?gaon, India",earthquake,4.4,mb,27.403,95.395,45.9,2012-05-04,1336162168020,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jk0a
+usp000jka9,"19 km N of Hoj?i, India",earthquake,5.4,mwb,26.175,92.889,43.3,2012-05-11,1336740095300,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jka9
+usp000jm05,"13 km E of Barpeta Road, India",earthquake,4.3,mb,26.491,91.1,34.7,2012-05-27,1338130887040,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jm05
+usp000jmm9,"12 km W of Gyalshing, India",earthquake,4.5,mb,27.306,88.13,51.5,2012-06-11,1339389359960,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jmm9
+usp000jmzk,"39 km NNW of Bhach?u, India",earthquake,5.0,mb,23.647,70.252,28.6,2012-06-19,1340136845720,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jmzk
+usp000jmz6,"10 km WSW of Kheri S?mpla, India",earthquake,4.1,mb,28.728,76.685,10.0,2012-06-19,1340114407610,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jmz6
+usp000jned,"64 km NNW of Hayuliang, India",earthquake,4.7,mb,28.638,96.393,43.1,2012-06-30,1341085405210,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jned
+usp000jney,"24 km ESE of Phek, India",earthquake,4.3,mb,25.587,94.723,58.2,2012-07-01,1341118444390,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jney
+usp000jnev,"21 km ESE of Phek, India",earthquake,5.6,mwb,25.592,94.696,58.0,2012-07-01,1341116032090,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jnev
+usp000jp0s,"26 km S of Phek, India",earthquake,5.2,mwb,25.424,94.48,52.1,2012-07-14,1342295717950,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jp0s
+usp000jp3e,"8 km S of North Vanlaiphai, India",earthquake,4.4,mb,23.054,93.074,47.6,2012-07-17,1342504841110,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jp3e
+usp000jpfg,"35 km ENE of Kishtw?r, India",earthquake,4.4,mb,33.466,76.105,56.2,2012-07-26,1343280698020,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jpfg
+usp000jpsx,"27 km E of Anantnag, India",earthquake,4.1,mb,33.731,75.446,10.0,2012-08-02,1343930426210,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jpsx
+usp000jqh4,"18 km NE of Dhing, India",earthquake,4.0,mb,26.561,92.622,57.0,2012-08-19,1345403097560,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jqh4
+usp000jqgm,"14 km SE of Dhekiajuli, India",earthquake,4.8,mb,26.599,92.57,48.9,2012-08-19,1345368289380,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jqgm
+usp000jrvu,"8 km SW of Nongstoin, India",earthquake,4.5,mb,25.455,91.208,45.1,2012-09-06,1346956031800,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jrvu
+usp000js60,"16 km WNW of Chur?ch?ndpur, India",earthquake,4.5,mb,24.41,93.53,60.4,2012-09-11,1347386989790,https://earthquake.usgs.gov/earthquakes/eventpage/usp000js60
+usp000jshq,"2 km E of Gangtok, India",earthquake,4.6,mb,27.33,88.642,42.2,2012-09-18,1347971185280,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jshq
+usp000jte6,"28 km ENE of Rang?p?ra, India",earthquake,4.5,mb,26.913,92.939,37.8,2012-10-02,1349203898010,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jte6
+usp000jte5,"34 km ENE of Rang?p?ra, India",earthquake,4.6,mb,26.953,92.994,35.0,2012-10-02,1349203242920,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jte5
+usp000jte2,"15 km ENE of Rang?p?ra, India",earthquake,5.2,mb,26.879,92.818,36.8,2012-10-02,1349203058700,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jte2
+usp000jtd8,"38 km WSW of Kyelang, India",earthquake,4.8,mb,32.471,76.632,10.0,2012-10-02,1349166894360,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jtd8
+usp000jtcv,"26 km NE of Dharamsala, India",earthquake,4.6,mb,32.401,76.507,19.1,2012-10-02,1349149530090,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jtcv
+usp000jtfr,"10 km NW of Dharamsala, India",earthquake,4.2,mb,32.296,76.254,10.0,2012-10-03,1349261366470,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jtfr
+usp000jtfn,"27 km NE of Kishtw?r, India",earthquake,4.1,mb,33.498,75.963,35.0,2012-10-03,1349258690650,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jtfn
+usp000jtrg,"71 km ENE of Sar?han, India",earthquake,4.9,mb,31.832,78.444,10.0,2012-10-08,1349718380670,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jtrg
+usp000jtx5,"6 km SW of W?ngjing, India",earthquake,4.0,mb,24.548,94.017,35.0,2012-10-12,1350083774620,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jtx5
+usp000ju41,"12 km NW of Jaisinghnagar, India",earthquake,5.0,mb,23.769,81.314,10.0,2012-10-18,1350527607970,https://earthquake.usgs.gov/earthquakes/eventpage/usp000ju41
+usp000judc,"36 km N of Shi Yomi, India",earthquake,4.0,mb,28.858,94.39,10.0,2012-10-24,1351112860670,https://earthquake.usgs.gov/earthquakes/eventpage/usp000judc
+usp000jus2,"14 km S of Morigaon, India",earthquake,4.6,mb,26.117,92.337,62.0,2012-10-30,1351561226490,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jus2
+usp000jvdc,"8 km N of Dharamsala, India",earthquake,4.0,mb,32.294,76.331,10.0,2012-11-11,1352665392680,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jvdc
+usp000jw1n,"9 km N of Udaipur, India",earthquake,4.5,mb,23.62,91.482,39.8,2012-11-25,1353823305530,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jw1n
+usp000jw4z,"18 km N of Uttark?shi, India",earthquake,4.4,mb,30.9,78.422,23.4,2012-11-27,1354018516870,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jw4z
+usp000jw9j,"9 km SW of Gyalshing, India",earthquake,4.7,mb,27.22,88.2,25.0,2012-11-30,1354304370580,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jw9j
+usp000jwp1,"11 km SE of K?ndla, India",earthquake,4.1,mb,22.96,70.302,10.0,2012-12-08,1354950370080,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jwp1
+usp000jwwy,"38 km E of B?ndarban, Bangladesh",earthquake,4.2,mb,22.222,92.592,10.0,2012-12-13,1355393122710,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jwwy
+usp000jx6n,"9 km SW of Kotputli, India",earthquake,3.9,mb,27.651,76.116,10.0,2012-12-20,1356008453810,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jx6n
+usp000jxkz,"5 km WNW of Kamalpur, India",earthquake,4.3,mb,24.209,91.782,22.5,2012-12-30,1356855403130,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jxkz
+usp000jxs4,"10 km NE of Imph?l, India",earthquake,4.4,mb,24.886,94.002,73.8,2013-01-03,1357192047730,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jxs4
+usp000jy0m,"37 km SSW of Shi Yomi, India",earthquake,4.2,mb,28.216,94.242,10.0,2013-01-07,1357536762820,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jy0m
+usp000jyzk,"3 km NW of Bamboo Flat, India",earthquake,4.6,mb,11.724,92.699,44.8,2013-02-04,1359940768890,https://earthquake.usgs.gov/earthquakes/eventpage/usp000jyzk
+usc000f5fv,"18 km NNE of Barkot, India",earthquake,4.6,mb,30.969,78.268,10.0,2013-02-11,1360579732100,https://earthquake.usgs.gov/earthquakes/eventpage/usc000f5fv
+usc000fcdj,"13 km SW of R?ngas, India",earthquake,3.6,mb,27.264,75.491,10.0,2013-02-24,1361667450210,https://earthquake.usgs.gov/earthquakes/eventpage/usc000fcdj
+usc000ff4h,"25 km SSW of Kar?mganj, India",earthquake,5.2,mwb,24.677,92.222,38.7,2013-03-02,1362187838630,https://earthquake.usgs.gov/earthquakes/eventpage/usc000ff4h
+us2013mwaf,"126 km NNE of P?sigh?t, India",earthquake,4.4,mb,29.101,95.869,27.0,2013-03-17,1363493859470,https://earthquake.usgs.gov/earthquakes/eventpage/us2013mwaf
+usb000g7uy,"Arunachal Pradesh, India",earthquake,5.2,mb,28.887,95.15,39.5,2013-04-16,1366101254090,https://earthquake.usgs.gov/earthquakes/eventpage/usb000g7uy
+usb000g7ns,"19 km ESE of Dispur, India",earthquake,4.4,mb,26.06,91.979,43.8,2013-04-16,1366075403420,https://earthquake.usgs.gov/earthquakes/eventpage/usb000g7ns
+usp000k08v,"31 km SW of Padam, India",earthquake,4.0,mb,33.249,76.663,42.2,2013-04-17,1366167698230,https://earthquake.usgs.gov/earthquakes/eventpage/usp000k08v
+us2013pmce,"35 km NE of Bomdila, India",earthquake,4.4,mb,27.513,92.644,28.3,2013-04-27,1367039816250,https://earthquake.usgs.gov/earthquakes/eventpage/us2013pmce
+us2013pmcc,"67 km NE of Bomdila, India",earthquake,4.1,mb,27.608,92.992,28.9,2013-04-27,1367032633120,https://earthquake.usgs.gov/earthquakes/eventpage/us2013pmcc
+usb000gikz,"18 km E of Doda, India",earthquake,4.5,mb,33.152,75.741,10.0,2013-04-30,1367314911600,https://earthquake.usgs.gov/earthquakes/eventpage/usb000gikz
+usb000gjjv,"4 km ENE of Bhadarw?h, India",earthquake,4.6,mb,33.001,75.764,10.0,2013-05-01,1367399985930,https://earthquake.usgs.gov/earthquakes/eventpage/usb000gjjv
+usp000k0h5,"8 km N of Bhadarw?h, India",earthquake,4.2,mb,33.055,75.724,10.0,2013-05-01,1367391936310,https://earthquake.usgs.gov/earthquakes/eventpage/usp000k0h5
+usb000gjhz,"16 km ENE of Bhadarw?h, India",earthquake,5.7,mww,33.061,75.863,15.0,2013-05-01,1367391433480,https://earthquake.usgs.gov/earthquakes/eventpage/usb000gjhz
+usp000k0ht,"18 km NNE of Bhadarw?h, India",earthquake,4.3,mb,33.121,75.827,15.8,2013-05-02,1367454641250,https://earthquake.usgs.gov/earthquakes/eventpage/usp000k0ht
+usp000k0hs,"3 km SW of Bhadarw?h, India",earthquake,4.2,mb,32.964,75.69,10.0,2013-05-02,1367454607400,https://earthquake.usgs.gov/earthquakes/eventpage/usp000k0hs
+us2013qec4,"11 km N of Bhadarw?h, India",earthquake,4.7,mb,33.087,75.709,48.0,2013-05-14,1368561816620,https://earthquake.usgs.gov/earthquakes/eventpage/us2013qec4
+usc000gwrb,"13 km N of Bhadarw?h, India",earthquake,4.7,mb,33.101,75.727,61.7,2013-05-14,1368561607770,https://earthquake.usgs.gov/earthquakes/eventpage/usc000gwrb
+usc000gwr4,"15 km N of Bhadarw?h, India",earthquake,4.3,mb,33.121,75.735,35.7,2013-05-14,1368561504430,https://earthquake.usgs.gov/earthquakes/eventpage/usc000gwr4
+usb000hbd2,"22 km NE of Kultali, India",earthquake,4.1,mb,22.02,88.572,10.0,2013-06-01,1370093333880,https://earthquake.usgs.gov/earthquakes/eventpage/usb000hbd2
+usb000hd78,"41 km WNW of Kyelang, India",earthquake,4.9,mb,32.672,76.601,41.1,2013-06-04,1370367290750,https://earthquake.usgs.gov/earthquakes/eventpage/usb000hd78
+usc000hgjk,"41 km NNE of Chamba, India",earthquake,4.0,mb,32.907,76.286,43.3,2013-06-05,1370469843100,https://earthquake.usgs.gov/earthquakes/eventpage/usc000hgjk
+usp000k1s8,"10 km N of Diphu, India",earthquake,4.1,mb,25.937,93.412,48.9,2013-07-06,1373146913420,https://earthquake.usgs.gov/earthquakes/eventpage/usp000k1s8
+usp000k1tj,"0 km NW of R?n?r B?z?r, India",earthquake,4.1,mb,23.84,91.359,10.1,2013-07-08,1373255060050,https://earthquake.usgs.gov/earthquakes/eventpage/usp000k1tj
+usp000k1v5,"125 km ENE of Kyelang, India",earthquake,4.0,mb,32.85,78.327,36.9,2013-07-09,1373385154080,https://earthquake.usgs.gov/earthquakes/eventpage/usp000k1v5
+usp000k1v3,Kashmir-Xizang border region,earthquake,4.1,mb,32.743,78.17,37.4,2013-07-09,1373381457450,https://earthquake.usgs.gov/earthquakes/eventpage/usp000k1v3
+usb000i9y4,"111 km ENE of Man?li, India",earthquake,5.0,mb,32.765,78.197,49.9,2013-07-09,1373377758870,https://earthquake.usgs.gov/earthquakes/eventpage/usb000i9y4
+usp000k1wu,"127 km NNW of Hayuliang, India",earthquake,4.2,mb,29.094,95.935,26.4,2013-07-11,1373568492420,https://earthquake.usgs.gov/earthquakes/eventpage/usp000k1wu
+usp000k1xk,"6 km SSE of Abhay?puri, India",earthquake,4.1,mb,26.267,90.7,48.2,2013-07-12,1373612492200,https://earthquake.usgs.gov/earthquakes/eventpage/usp000k1xk
+usb000idsv,"27 km NE of Dharamsala, India",earthquake,4.4,mb,32.383,76.535,25.5,2013-07-13,1373737776640,https://earthquake.usgs.gov/earthquakes/eventpage/usb000idsv
+usb000iztl,"6 km ESE of Bhach?u, India",earthquake,4.0,mb,23.2863,70.4026,20.0,2013-07-29,1375103223000,https://earthquake.usgs.gov/earthquakes/eventpage/usb000iztl
+usb000iug2,"17 km E of Kishtw?r, India",earthquake,5.2,mb,33.2967,75.9504,42.43,2013-08-02,1375479466070,https://earthquake.usgs.gov/earthquakes/eventpage/usb000iug2
+usb000itvz,"16 km ESE of Kishtw?r, India",earthquake,5.0,mwb,33.2663,75.9377,14.12,2013-08-02,1375410767770,https://earthquake.usgs.gov/earthquakes/eventpage/usb000itvz
+usb000j2v5,"15 km E of Kishtw?r, India",earthquake,4.1,mb,33.3339,75.9342,50.45,2013-08-05,1375713960350,https://earthquake.usgs.gov/earthquakes/eventpage/usb000j2v5
+usb000ivha,"28 km NE of Kishtw?r, India",earthquake,4.3,mb,33.4569,76.0182,46.77,2013-08-05,1375711068780,https://earthquake.usgs.gov/earthquakes/eventpage/usb000ivha
+usb000j2w5,"9 km NE of Sh?ntipur, India",earthquake,4.5,mb,23.3104,88.4902,35.88,2013-08-06,1375814190500,https://earthquake.usgs.gov/earthquakes/eventpage/usb000j2w5
+usb000j66f,"14 km SE of Kishtw?r, India",earthquake,4.8,mb,33.2183,75.8728,44.81,2013-08-18,1376870011680,https://earthquake.usgs.gov/earthquakes/eventpage/usb000j66f
+usb000j81c,"8 km SSE of Dhekiajuli, India",earthquake,4.2,mb,26.6379,92.5235,53.17,2013-08-21,1377074511110,https://earthquake.usgs.gov/earthquakes/eventpage/usb000j81c
+usb000j80x,"9 km SSE of Dhekiajuli, India",earthquake,4.2,mb,26.6306,92.5269,54.4,2013-08-21,1377068241490,https://earthquake.usgs.gov/earthquakes/eventpage/usb000j80x
+usb000jd2p,"1 km NNE of Una, India",earthquake,4.4,mb,31.4785,76.2727,38.33,2013-08-29,1377771204110,https://earthquake.usgs.gov/earthquakes/eventpage/usb000jd2p
+usb000jehx,"28 km NNE of Shi Yomi, India",earthquake,4.5,mb,28.7788,94.4454,29.91,2013-08-31,1377983194490,https://earthquake.usgs.gov/earthquakes/eventpage/usb000jehx
+usb000jfkv,"11 km SE of Kishtw?r, India",earthquake,4.2,mb,33.2574,75.8656,10.0,2013-09-03,1378195579150,https://earthquake.usgs.gov/earthquakes/eventpage/usb000jfkv
+usb000jirl,"14 km NE of Batoti, India",earthquake,4.5,mb,33.2221,75.404,10.24,2013-09-05,1378404688600,https://earthquake.usgs.gov/earthquakes/eventpage/usb000jirl
+usb000jm0y,"14 km SSW of Bomdila, India",earthquake,4.5,mb,27.1438,92.3593,10.0,2013-09-09,1378727896360,https://earthquake.usgs.gov/earthquakes/eventpage/usb000jm0y
+usb000k60p,"39 km ESE of Darlawn, India",earthquake,4.6,mb,23.8621,93.2795,55.92,2013-09-26,1380173405660,https://earthquake.usgs.gov/earthquakes/eventpage/usb000k60p
+usb000k57j,"11 km WNW of Singtam, India",earthquake,5.2,mb,27.2898,88.4022,9.87,2013-10-03,1380780759140,https://earthquake.usgs.gov/earthquakes/eventpage/usb000k57j
+usb000kdfs,"29 km NNE of Hoj?i, India",earthquake,4.2,mb,26.2602,92.9225,7.87,2013-10-07,1381179238620,https://earthquake.usgs.gov/earthquakes/eventpage/usb000kdfs
+usc000knei,"24 km NE of Bhadarw?h, India",earthquake,4.5,mb,33.1049,75.9359,41.6,2013-10-26,1382745903550,https://earthquake.usgs.gov/earthquakes/eventpage/usc000knei
+usb000ktgz,"9 km NE of Gagret, India",earthquake,4.4,mb,31.726,76.1301,41.11,2013-11-06,1383749594040,https://earthquake.usgs.gov/earthquakes/eventpage/usb000ktgz
+usb000kylc,"30 km SSW of Bok?kh?t, India",earthquake,4.8,mb,26.3701,93.5345,46.84,2013-11-06,1383711560640,https://earthquake.usgs.gov/earthquakes/eventpage/usb000kylc
+usb000ktbm,"24 km SSW of Num?ligarh, India",earthquake,5.4,mb,26.4118,93.6451,34.32,2013-11-06,1383711376060,https://earthquake.usgs.gov/earthquakes/eventpage/usb000ktbm
+usb000kzjv,"43 km NNE of Leh, India",earthquake,4.2,mb,34.5371,77.7468,30.76,2013-11-15,1384554068700,https://earthquake.usgs.gov/earthquakes/eventpage/usb000kzjv
+usb000l7uv,"103 km NNE of P?sigh?t, India",earthquake,5.0,mb,28.8721,95.8701,35.15,2013-11-29,1385690089070,https://earthquake.usgs.gov/earthquakes/eventpage/usb000l7uv
+usb000lb7b,"12 km NNE of Al?pur Du?r, India",earthquake,4.7,mb,26.5885,89.5628,13.6,2013-12-04,1386162319880,https://earthquake.usgs.gov/earthquakes/eventpage/usb000lb7b
+usb000lcjj,"156 km ENE of Man?li, India",earthquake,4.3,mb,32.8918,78.6622,41.12,2013-12-06,1386324541050,https://earthquake.usgs.gov/earthquakes/eventpage/usb000lcjj
+usb000m2pi,"27 km NE of Darlawn, India",earthquake,4.2,mb,24.1788,93.1207,38.13,2013-12-30,1388396653340,https://earthquake.usgs.gov/earthquakes/eventpage/usb000m2pi
+usb000m7f8,"85 km NNW of Ziro, India",earthquake,4.1,mb,28.2474,93.3721,15.05,2014-01-10,1389390036000,https://earthquake.usgs.gov/earthquakes/eventpage/usb000m7f8
+usb000n1g8,"18 km ESE of Dirba, India",earthquake,4.6,mb,30.0104,76.1747,16.02,2014-02-21,1392965207260,https://earthquake.usgs.gov/earthquakes/eventpage/usb000n1g8
+usc000mx12,"22 km NNW of Rang?p?ra, India",earthquake,4.4,mb,27.013,92.5521,53.66,2014-02-23,1393175092940,https://earthquake.usgs.gov/earthquakes/eventpage/usc000mx12
+usc000mypg,"7 km WSW of Moir?ng, India",earthquake,4.4,mb,24.4736,93.7131,59.51,2014-02-26,1393448335070,https://earthquake.usgs.gov/earthquakes/eventpage/usc000mypg
+usb000mywm,"10 km S of R?n?r B?z?r, India",earthquake,3.9,mb,23.7432,91.3541,37.8,2014-02-28,1393593090330,https://earthquake.usgs.gov/earthquakes/eventpage/usb000mywm
+usc000nz4i,"28 km NNE of Hoj?i, India",earthquake,4.4,mb,26.2313,92.9947,41.23,2014-04-01,1396374304700,https://earthquake.usgs.gov/earthquakes/eventpage/usc000nz4i
+usc000p7dd,"34 km SW of Koh?ma, India",earthquake,4.4,mb,25.461,93.8616,52.33,2014-04-06,1396766278910,https://earthquake.usgs.gov/earthquakes/eventpage/usc000p7dd
+usb000pr2b,"51 km SSE of Kargil, India",earthquake,4.1,mb,34.1021,76.2379,34.0,2014-04-19,1397896160330,https://earthquake.usgs.gov/earthquakes/eventpage/usb000pr2b
+usb000qtv9,"28 km SSE of Tezpur, India",earthquake,4.2,mb,26.4109,92.9493,52.02,2014-05-18,1400441635750,https://earthquake.usgs.gov/earthquakes/eventpage/usb000qtv9
+usc000rgqv,"17 km NNW of Kokrajhar, India",earthquake,4.0,mb,26.5567,90.227,10.0,2014-05-30,1401431868980,https://earthquake.usgs.gov/earthquakes/eventpage/usc000rgqv
+usc000rf2p,"16 km N of Doda, India",earthquake,5.0,mb,33.292,75.5807,42.74,2014-06-13,1402666372870,https://earthquake.usgs.gov/earthquakes/eventpage/usc000rf2p
+usc000rfff,"15 km WNW of Rang?p?ra, India",earthquake,4.3,mb,26.8748,92.5167,10.0,2014-06-14,1402723467440,https://earthquake.usgs.gov/earthquakes/eventpage/usc000rfff
+usc000rgty,"17 km NE of Dharamsala, India",earthquake,4.2,mb,32.3316,76.4467,33.51,2014-06-17,1403026270950,https://earthquake.usgs.gov/earthquakes/eventpage/usc000rgty
+usb000rvv3,"31 km NE of Imph?l, India",earthquake,4.3,mb,25.0114,94.1629,69.7,2014-07-01,1404245189070,https://earthquake.usgs.gov/earthquakes/eventpage/usb000rvv3
+usb000rvy7,western Xizang-India border region,earthquake,4.0,mb,30.2451,80.3384,35.0,2014-07-03,1404387300300,https://earthquake.usgs.gov/earthquakes/eventpage/usb000rvy7
+usc000rqyt,"55 km NNW of Dh?rchula, India",earthquake,4.1,mb,30.3227,80.3415,43.73,2014-07-06,1404658093060,https://earthquake.usgs.gov/earthquakes/eventpage/usc000rqyt
+usb000rwbx,"13 km SE of Koch Bih?r, India",earthquake,4.0,mb,26.2364,89.5355,14.91,2014-07-22,1406072115370,https://earthquake.usgs.gov/earthquakes/eventpage/usb000rwbx
+usb000rx2e,"60 km ESE of Kishtw?r, India",earthquake,4.0,mb,33.1264,76.3749,17.03,2014-07-25,1406264176680,https://earthquake.usgs.gov/earthquakes/eventpage/usb000rx2e
+usc000s7yq,"7 km NE of Barjala, India",earthquake,4.1,mb,23.6717,91.4071,38.0,2014-08-17,1408307672440,https://earthquake.usgs.gov/earthquakes/eventpage/usc000s7yq
+usc000s8xh,"Arunachal Pradesh, India",earthquake,4.1,mb,27.5614,92.5625,38.3,2014-08-20,1408521903110,https://earthquake.usgs.gov/earthquakes/eventpage/usc000s8xh
+usb000s4v3,"15 km NE of Dharamsala, India",earthquake,4.9,mb,32.3289,76.4266,10.0,2014-08-21,1408608678820,https://earthquake.usgs.gov/earthquakes/eventpage/usb000s4v3
+usb000s5ta,"28 km NE of B?geshwar, India",earthquake,4.4,mb,30.0384,79.9591,10.0,2014-08-24,1408868971740,https://earthquake.usgs.gov/earthquakes/eventpage/usb000s5ta
+usb000scjw,"39 km NW of Mawlaik, Myanmar",earthquake,4.4,mb,23.8778,94.111,10.0,2014-09-04,1409815846190,https://earthquake.usgs.gov/earthquakes/eventpage/usb000scjw
+usb000sf6i,"18 km NE of Mank?char, India",earthquake,4.1,mb,25.6524,89.9947,15.0,2014-09-12,1410508601570,https://earthquake.usgs.gov/earthquakes/eventpage/usb000sf6i
+usb000sfhk,"72 km NE of Bomdila, India",earthquake,4.1,mb,27.737,92.9356,51.18,2014-09-13,1410579086050,https://earthquake.usgs.gov/earthquakes/eventpage/usb000sfhk
+usb000snbu,"109 km NNE of Sarupathar, India",earthquake,4.7,mb,27.1694,97.0744,10.0,2014-10-17,1413539090750,https://earthquake.usgs.gov/earthquakes/eventpage/usb000snbu
+usb000sq85,"49 km SE of Chur?ch?ndpur, India",earthquake,4.6,mb,23.9814,93.9631,69.37,2014-10-24,1414109126880,https://earthquake.usgs.gov/earthquakes/eventpage/usb000sq85
+usc000sx9z,"7 km E of Dergaon, India",earthquake,4.3,mb,26.7052,94.045,57.37,2014-11-02,1414906864300,https://earthquake.usgs.gov/earthquakes/eventpage/usc000sx9z
+usb000sy88,"203 km NW of Sabang, Indonesia",earthquake,4.1,mb,7.0473,93.8879,10.0,2014-11-08,1415416684960,https://earthquake.usgs.gov/earthquakes/eventpage/usb000sy88
+usc000sxxk,"33 km SSW of Chur?ch?ndpur, India",earthquake,4.3,mb,24.0419,93.581,60.62,2014-11-16,1416170014210,https://earthquake.usgs.gov/earthquakes/eventpage/usc000sxxk
+usc000syhy,"32 km E of Bhadarw?h, India",earthquake,4.3,mb,32.9378,76.059,60.82,2014-11-18,1416326132580,https://earthquake.usgs.gov/earthquakes/eventpage/usc000syhy
+usb000t0sq,"90 km N of Bamboo Flat, India",earthquake,5.3,mb,12.5135,92.7957,43.76,2014-11-28,1417137525610,https://earthquake.usgs.gov/earthquakes/eventpage/usb000t0sq
+usc000t3w5,"7 km NW of Rang?p?ra, India",earthquake,4.6,mb,26.886,92.6206,53.1,2014-12-04,1417737231870,https://earthquake.usgs.gov/earthquakes/eventpage/usc000t3w5
+usc000t88g,western Xizang-India border region,earthquake,4.1,mb,30.6685,80.0267,10.0,2014-12-06,1417840062580,https://earthquake.usgs.gov/earthquakes/eventpage/usc000t88g
+usc000t9ae,"13 km SE of Saiha, India",earthquake,4.4,mb,22.4184,93.0824,48.25,2014-12-22,1419290688140,https://earthquake.usgs.gov/earthquakes/eventpage/usc000t9ae
+usc000taqh,"10 km ENE of H?jo, India",earthquake,4.0,mb,26.2946,91.6204,45.02,2014-12-29,1419874017600,https://earthquake.usgs.gov/earthquakes/eventpage/usc000taqh
+usc000th5a,"8 km S of Chur?ch?ndpur, India",earthquake,4.2,mb,24.257,93.6863,61.69,2015-01-05,1420472373240,https://earthquake.usgs.gov/earthquakes/eventpage/usc000th5a
+usc000tfx6,"32 km SSW of Lunglei, India",earthquake,4.3,mb,22.6215,92.6144,50.37,2015-01-15,1421285584600,https://earthquake.usgs.gov/earthquakes/eventpage/usc000tfx6
+usc000tkxl,"88 km NNE of Bamboo Flat, India",earthquake,4.2,mb,12.4886,92.8765,33.17,2015-01-23,1421972981070,https://earthquake.usgs.gov/earthquakes/eventpage/usc000tkxl
+usc000tj70,"70 km N of Bamboo Flat, India",earthquake,4.4,mb,12.3316,92.7859,29.61,2015-01-26,1422296963530,https://earthquake.usgs.gov/earthquakes/eventpage/usc000tj70
+usc000tkr7,"34 km SW of Bok?kh?t, India",earthquake,4.2,mb,26.4166,93.3551,45.22,2015-02-01,1422806448230,https://earthquake.usgs.gov/earthquakes/eventpage/usc000tkr7
+usb000tnl7,"45 km SE of Chur?ch?ndpur, India",earthquake,4.8,mb,23.9982,93.923,65.84,2015-02-12,1423751587830,https://earthquake.usgs.gov/earthquakes/eventpage/usb000tnl7
+usb000tpit,"15 km SSE of Kargil, India",earthquake,4.7,mb,34.4283,76.2031,48.05,2015-02-15,1424009660990,https://earthquake.usgs.gov/earthquakes/eventpage/usb000tpit
+us10001sx7,"11 km SE of P?palkoti, India",earthquake,4.9,mb,30.3521,79.5107,10.0,2015-04-01,1427923434400,https://earthquake.usgs.gov/earthquakes/eventpage/us10001sx7
+us20002763,"11 km ESE of Rang?p?ra, India",earthquake,4.8,mb,26.7924,92.7714,35.0,2015-04-16,1429221949650,https://earthquake.usgs.gov/earthquakes/eventpage/us20002763
+us20002aid,"3 km SW of Tuensang, India",earthquake,4.8,mb,26.2401,94.7996,10.0,2015-04-30,1430421678100,https://earthquake.usgs.gov/earthquakes/eventpage/us20002aid
+us10002c8y,"27 km S of Kakching, India",earthquake,4.3,mb,24.2488,93.9733,64.58,2015-05-26,1432661053450,https://earthquake.usgs.gov/earthquakes/eventpage/us10002c8y
+us10002m67,"18 km N of B?sugaon, India",earthquake,5.1,mwb,26.6384,90.41,26.0,2015-06-28,1435453528560,https://earthquake.usgs.gov/earthquakes/eventpage/us10002m67
+us20002xmg,"19 km SE of Go?lp?ra, India",earthquake,4.0,mb,26.0436,90.7596,42.34,2015-06-30,1435670157200,https://earthquake.usgs.gov/earthquakes/eventpage/us20002xmg
+us20002wjm,"20 km N of Bongaigaon, India",earthquake,4.3,mb,26.6628,90.5991,19.67,2015-07-10,1436532803250,https://earthquake.usgs.gov/earthquakes/eventpage/us20002wjm
+us200031b2,"22 km N of North Lakhimpur, India",earthquake,4.1,mb,27.4318,94.1447,14.66,2015-07-10,1436493194730,https://earthquake.usgs.gov/earthquakes/eventpage/us200031b2
+us20002ygc,"24 km NE of Rudrapray?g, India",earthquake,4.4,mb,30.4476,79.1538,10.0,2015-07-18,1437263288680,https://earthquake.usgs.gov/earthquakes/eventpage/us20002ygc
+us1000312b,"34 km S of Chur?ch?ndpur, India",earthquake,4.2,mb,24.0249,93.694,59.71,2015-07-21,1437466897980,https://earthquake.usgs.gov/earthquakes/eventpage/us1000312b
+us10002y84,"60 km NNW of Dh?rchula, India",earthquake,4.1,mb,30.3652,80.3368,10.0,2015-08-05,1438802156760,https://earthquake.usgs.gov/earthquakes/eventpage/us10002y84
+us100033t5,"4 km WSW of Lakhipur, India",earthquake,3.9,mb,26.0142,90.2598,42.95,2015-08-20,1440098474810,https://earthquake.usgs.gov/earthquakes/eventpage/us100033t5
+us20003g1d,"7 km W of R?ngas, India",earthquake,4.0,mb,27.3767,75.4937,14.2,2015-09-03,1441303067570,https://earthquake.usgs.gov/earthquakes/eventpage/us20003g1d
+us20003kq2,"21 km N of Hoj?i, India",earthquake,4.2,mb,26.1923,92.8261,47.23,2015-09-05,1441431543450,https://earthquake.usgs.gov/earthquakes/eventpage/us20003kq2
+us20003n08,"13 km SE of D?nh?ta, India",earthquake,4.0,mb,26.0549,89.5568,18.5,2015-09-11,1442015819380,https://earthquake.usgs.gov/earthquakes/eventpage/us20003n08
+us20003p4y,"11 km NE of Rangia, India",earthquake,4.4,mb,26.5308,91.6928,48.82,2015-09-25,1443200261390,https://earthquake.usgs.gov/earthquakes/eventpage/us20003p4y
+us10003iqz,"21 km NW of Dh?rchula, India",earthquake,4.6,mb,29.996,80.3737,35.0,2015-09-29,1443518837090,https://earthquake.usgs.gov/earthquakes/eventpage/us10003iqz
+us10003kl7,"70 km S of Islamkot, Pakistan",earthquake,4.3,mb,24.0615,70.2017,10.0,2015-10-06,1444091303290,https://earthquake.usgs.gov/earthquakes/eventpage/us10003kl7
+us10003l2c,"8 km NE of Sundarnagar, India",earthquake,4.2,mb,31.5958,76.9677,36.04,2015-10-08,1444266261950,https://earthquake.usgs.gov/earthquakes/eventpage/us10003l2c
+us10003qwy,"44 km E of Yairipok, India",earthquake,4.3,mb,24.7157,94.4863,63.02,2015-10-17,1445063379650,https://earthquake.usgs.gov/earthquakes/eventpage/us10003qwy
+us200040cl,"13 km NW of Darlawn, India",earthquake,4.3,mb,24.1002,92.8262,38.49,2015-10-28,1446076489660,https://earthquake.usgs.gov/earthquakes/eventpage/us200040cl
+us200040l5,"11 km W of Hail?k?ndi, India",earthquake,4.8,mb,24.6819,92.4488,36.31,2015-10-29,1446156956450,https://earthquake.usgs.gov/earthquakes/eventpage/us200040l5
+us1000419g,"30 km SE of Tezpur, India",earthquake,4.7,mb,26.4076,92.9745,54.52,2015-11-25,1448468110640,https://earthquake.usgs.gov/earthquakes/eventpage/us1000419g
+us100041zf,"76 km NNE of Uttark?shi, India",earthquake,4.1,mb,31.373,78.7325,35.0,2015-11-29,1448765272820,https://earthquake.usgs.gov/earthquakes/eventpage/us100041zf
+us10004846,"6 km E of Gobindpur, India",earthquake,4.5,mb,23.8301,86.5783,14.79,2015-12-15,1450146915500,https://earthquake.usgs.gov/earthquakes/eventpage/us10004846
+us10004b7b,"36 km NE of Hoj?i, India",earthquake,4.3,mb,26.2583,93.0894,48.5,2015-12-23,1450862526370,https://earthquake.usgs.gov/earthquakes/eventpage/us10004b7b
+us10004b2n,"29 km W of Imph?l, India",earthquake,6.7,mww,24.8036,93.6505,55.0,2016-01-03,1451862322270,https://earthquake.usgs.gov/earthquakes/eventpage/us10004b2n
+us10004c4z,"40 km ENE of Lakhipur, India",earthquake,4.3,mb,24.8896,93.4003,58.15,2016-01-06,1452075913360,https://earthquake.usgs.gov/earthquakes/eventpage/us10004c4z
+us20004x0r,"33 km NNW of Chamba, India",earthquake,4.3,mb,32.8455,76.043,58.67,2016-02-04,1454569836880,https://earthquake.usgs.gov/earthquakes/eventpage/us20004x0r
+us20004z10,"33 km E of Bhadarw?h, India",earthquake,4.2,mb,32.9944,76.0777,40.2,2016-02-09,1455030833700,https://earthquake.usgs.gov/earthquakes/eventpage/us20004z10
+us200050p4,"34 km NW of Bokaj?n, India",earthquake,4.7,mb,26.196,93.4977,39.72,2016-02-16,1455664019690,https://earthquake.usgs.gov/earthquakes/eventpage/us200050p4
+us10004x93,"9 km NW of Birpara, India",earthquake,3.9,mb,26.7746,89.092,14.88,2016-03-12,1457799312250,https://earthquake.usgs.gov/earthquakes/eventpage/us10004x93
+us10004x9h,"9 km W of Morigaon, India",earthquake,4.5,mb,26.245,92.2565,53.71,2016-03-13,1457865011160,https://earthquake.usgs.gov/earthquakes/eventpage/us10004x9h
+us20005ai2,"46 km ESE of Leh, India",earthquake,4.1,mb,34.044,78.0686,31.9,2016-03-17,1458233221810,https://earthquake.usgs.gov/earthquakes/eventpage/us20005ai2
+us20005dxs,"25 km SSE of Go?lp?ra, India",earthquake,4.0,mb,25.9519,90.6891,10.0,2016-03-28,1459190406780,https://earthquake.usgs.gov/earthquakes/eventpage/us20005dxs
+us20005fj8,"38 km SE of Lakhipur, India",earthquake,5.0,mb,25.7595,90.5452,10.0,2016-04-05,1459842144390,https://earthquake.usgs.gov/earthquakes/eventpage/us20005fj8
+us10005h6s,"14 km NE of Cherrapunji, India",earthquake,4.1,mb,25.4013,91.7893,37.62,2016-05-07,1462614219640,https://earthquake.usgs.gov/earthquakes/eventpage/us10005h6s
+us10005jku,"16 km SSW of Lakhipur, India",earthquake,4.3,mb,25.9006,90.2255,35.12,2016-05-16,1463421827500,https://earthquake.usgs.gov/earthquakes/eventpage/us10005jku
+us10005jjq,"36 km ENE of Bhadarw?h, India",earthquake,4.1,mb,33.0759,76.0936,35.0,2016-05-24,1464085079320,https://earthquake.usgs.gov/earthquakes/eventpage/us10005jjq
+us20006far,"12 km SSW of Gariadhar, India",earthquake,4.1,mb,21.4276,71.5526,10.0,2016-07-17,1468727697560,https://earthquake.usgs.gov/earthquakes/eventpage/us20006far
+us100069uf,"67 km NNE of Shi Yomi, India",earthquake,4.1,mb,29.068,94.6895,28.23,2016-07-30,1469879936360,https://earthquake.usgs.gov/earthquakes/eventpage/us100069uf
+us10006acy,"15 km WNW of Seoni, India",earthquake,4.5,mb,31.3148,76.9876,35.06,2016-08-01,1470058712850,https://earthquake.usgs.gov/earthquakes/eventpage/us10006acy
+us10006j3q,"2 km ENE of Rohru, India",earthquake,4.1,mb,31.2127,77.7742,10.0,2016-08-27,1472269088270,https://earthquake.usgs.gov/earthquakes/eventpage/us10006j3q
+us20006ufn,"6 km NE of R?mpur, India",earthquake,4.5,mb,31.4834,77.6806,10.0,2016-08-27,1472261705900,https://earthquake.usgs.gov/earthquakes/eventpage/us20006ufn
+us20006ufk,"8 km ENE of R?mpur, India",earthquake,4.6,mb,31.4746,77.7102,10.0,2016-08-27,1472260470110,https://earthquake.usgs.gov/earthquakes/eventpage/us20006ufk
+us10006jnm,"52 km NNE of Along, India",earthquake,4.6,mb,28.6255,94.9397,23.69,2016-09-02,1472826660980,https://earthquake.usgs.gov/earthquakes/eventpage/us10006jnm
+us10006nsd,"7 km N of Beri Kh?s, India",earthquake,4.1,mb,28.7684,76.5733,10.0,2016-09-10,1473521243480,https://earthquake.usgs.gov/earthquakes/eventpage/us10006nsd
+us10006sux,"15 km SSW of Kakching, India",earthquake,4.3,mb,24.368,93.9151,63.47,2016-09-17,1474080383340,https://earthquake.usgs.gov/earthquakes/eventpage/us10006sux
+us20007dpw,"45 km SE of Pahlg?m, India",earthquake,4.3,mb,33.7459,75.6917,35.0,2016-10-04,1475590761580,https://earthquake.usgs.gov/earthquakes/eventpage/us20007dpw
+us20007dug,"21 km S of Tezpur, India",earthquake,4.3,mb,26.443,92.773,56.85,2016-10-06,1475765277210,https://earthquake.usgs.gov/earthquakes/eventpage/us20007dug
+us20007g8h,"5 km NW of Lakhipur, India",earthquake,4.6,mb,26.0659,90.2619,24.31,2016-10-23,1477238201960,https://earthquake.usgs.gov/earthquakes/eventpage/us20007g8h
+us20007gsu,"18 km S of Serchh?p, India",earthquake,4.7,mb,23.1261,92.8708,50.3,2016-10-26,1477463349950,https://earthquake.usgs.gov/earthquakes/eventpage/us20007gsu
+us1000781i,"23 km W of Hail?k?ndi, India",earthquake,4.6,mb,24.6475,92.3284,32.42,2016-11-15,1479175821120,https://earthquake.usgs.gov/earthquakes/eventpage/us1000781i
+us1000793m,"14 km SE of B?wal, India",earthquake,4.4,mb,28.0012,76.7017,10.0,2016-11-16,1479337164610,https://earthquake.usgs.gov/earthquakes/eventpage/us1000793m
+us10007e1x,"18 km NE of Dh?rchula, India",earthquake,5.2,mb,29.979,80.6321,31.96,2016-12-01,1480611170110,https://earthquake.usgs.gov/earthquakes/eventpage/us10007e1x
+us10007t4j,"119 km N of Bamboo Flat, India",earthquake,4.3,mb,12.763,92.9305,35.0,2016-12-27,1482835819090,https://earthquake.usgs.gov/earthquakes/eventpage/us10007t4j
+us10007ud9,"34 km N of Ziro, India",earthquake,4.4,mb,27.9089,93.8486,18.03,2017-01-03,1483471946800,https://earthquake.usgs.gov/earthquakes/eventpage/us10007ud9
+us10007pfk,"18 km ENE of ?mb?sa, India",earthquake,5.7,mww,24.0151,92.0177,32.0,2017-01-03,1483434542080,https://earthquake.usgs.gov/earthquakes/eventpage/us10007pfk
+us20008ih1,"8 km N of Shillong, India",earthquake,4.3,mb,25.6419,91.8799,35.0,2017-01-24,1485260738780,https://earthquake.usgs.gov/earthquakes/eventpage/us20008ih1
+us20008hyg,"36 km NW of P?palkoti, India",earthquake,5.1,mwb,30.6544,79.1645,16.05,2017-02-06,1486400586530,https://earthquake.usgs.gov/earthquakes/eventpage/us20008hyg
+us20008j9t,"16 km WNW of Nongstoin, India",earthquake,4.4,mb,25.548,91.1035,36.94,2017-02-12,1486872333570,https://earthquake.usgs.gov/earthquakes/eventpage/us20008j9t
+us20008m0e,"37 km SSW of Chur?ch?ndpur, India",earthquake,5.0,mb,24.0437,93.4825,59.8,2017-02-24,1487937770650,https://earthquake.usgs.gov/earthquakes/eventpage/us20008m0e
+us100086vs,"53 km ENE of Yairipok, India",earthquake,4.1,mb,24.8454,94.5486,65.83,2017-03-03,1488583803100,https://earthquake.usgs.gov/earthquakes/eventpage/us100086vs
+us20008vc0,"51 km WNW of H?flong, India",earthquake,4.4,mb,25.3798,92.5623,34.67,2017-03-21,1490110845410,https://earthquake.usgs.gov/earthquakes/eventpage/us20008vc0
+us20008uvs,"4 km SSE of Rangpo, India",earthquake,4.5,mb,27.1419,88.5534,24.39,2017-03-26,1490564531940,https://earthquake.usgs.gov/earthquakes/eventpage/us20008uvs
+us10008ii5,Kashmir-India border region,earthquake,4.6,mb,33.9575,76.422,51.3,2017-04-18,1492492315400,https://earthquake.usgs.gov/earthquakes/eventpage/us10008ii5
+us10008na7,"40 km WNW of Nongstoin, India",earthquake,4.3,mb,25.6263,90.8833,31.19,2017-04-25,1493136895930,https://earthquake.usgs.gov/earthquakes/eventpage/us10008na7
+us10008udz,"9 km WNW of Gyalshing, India",earthquake,4.2,mb,27.3266,88.1714,10.0,2017-05-16,1494972799060,https://earthquake.usgs.gov/earthquakes/eventpage/us10008udz
+us10008tgd,"40 km E of Bhadarw?h, India",earthquake,4.5,mb,33.0204,76.1431,42.99,2017-05-19,1495152153540,https://earthquake.usgs.gov/earthquakes/eventpage/us10008tgd
+us10008tqh,"38 km NNE of Chamba, India",earthquake,4.2,mb,32.8696,76.2986,35.36,2017-05-20,1495259324460,https://earthquake.usgs.gov/earthquakes/eventpage/us10008tqh
+us10008w1v,"15 km E of Kishtw?r, India",earthquake,4.5,mb,33.2999,75.9276,35.9,2017-05-29,1496066009160,https://earthquake.usgs.gov/earthquakes/eventpage/us10008w1v
+us20009j48,"16 km NW of Kharkhauda, India",earthquake,4.7,mb,28.9744,76.7797,10.0,2017-06-01,1496357754880,https://earthquake.usgs.gov/earthquakes/eventpage/us20009j48
+us20009lhc,"6 km ENE of R?j?pur, India",earthquake,4.3,mb,16.6688,73.576,15.46,2017-06-03,1496513690550,https://earthquake.usgs.gov/earthquakes/eventpage/us20009lhc
+us20009nhw,"3 km WSW of Thoub?l, India",earthquake,4.6,mb,24.6306,93.9674,21.47,2017-06-18,1497825346460,https://earthquake.usgs.gov/earthquakes/eventpage/us20009nhw
+us100098ci,"112 km NNE of P?sigh?t, India",earthquake,4.5,mb,29.0249,95.7052,19.48,2017-07-09,1499587189770,https://earthquake.usgs.gov/earthquakes/eventpage/us100098ci
+us2000a1bp,"21 km S of Dharmanagar, India",earthquake,4.4,mb,24.1789,92.2002,38.77,2017-07-21,1500596622350,https://earthquake.usgs.gov/earthquakes/eventpage/us2000a1bp
+us2000a3r9,"5 km WSW of Chur?ch?ndpur, India",earthquake,5.1,mww,24.3214,93.6199,53.23,2017-08-02,1501697888620,https://earthquake.usgs.gov/earthquakes/eventpage/us2000a3r9
+us2000a7bq,"12 km WSW of Chur?ch?ndpur, India",earthquake,4.2,mb,24.3109,93.5456,62.84,2017-08-08,1502152538010,https://earthquake.usgs.gov/earthquakes/eventpage/us2000a7bq
+us2000a8n7,"36 km NNE of Chamba, India",earthquake,4.4,mb,32.8724,76.2437,44.78,2017-08-16,1502854013080,https://earthquake.usgs.gov/earthquakes/eventpage/us2000a8n7
+us2000a90q,"15 km S of Zunheboto, India",earthquake,4.6,mb,25.8288,94.5263,61.1,2017-08-17,1502955513100,https://earthquake.usgs.gov/earthquakes/eventpage/us2000a90q
+us2000abbd,"34 km NNW of M?lvan, India",earthquake,4.1,mb,16.3657,73.3863,10.0,2017-08-19,1503161546120,https://earthquake.usgs.gov/earthquakes/eventpage/us2000abbd
+us2000ahj3,"26 km S of Tura, India",earthquake,4.1,mb,25.275,90.2279,36.67,2017-09-07,1504794723630,https://earthquake.usgs.gov/earthquakes/eventpage/us2000ahj3
+us2000atf6,"5 km WSW of Sumbal, India",earthquake,4.6,mb,34.2131,74.5944,35.0,2017-09-23,1506125651480,https://earthquake.usgs.gov/earthquakes/eventpage/us2000atf6
+us2000b0he,"146 km N of Bamboo Flat, India",earthquake,4.2,mb,13.0038,92.9286,32.08,2017-09-25,1506371231320,https://earthquake.usgs.gov/earthquakes/eventpage/us2000b0he
+us2000b22r,"70 km NNW of Hayuliang, India",earthquake,4.0,mb,28.6799,96.3197,34.7,2017-10-01,1506860297300,https://earthquake.usgs.gov/earthquakes/eventpage/us2000b22r
+us1000atxi,"50 km ENE of Kishtw?r, India",earthquake,4.6,mb,33.5105,76.2599,32.12,2017-10-19,1508375425000,https://earthquake.usgs.gov/earthquakes/eventpage/us1000atxi
+us1000axdn,"30 km E of Kulu, India",earthquake,4.1,mb,31.9508,77.4341,14.96,2017-10-27,1509071865580,https://earthquake.usgs.gov/earthquakes/eventpage/us1000axdn
+us1000bkfr,"17 km W of Gyalshing, India",earthquake,4.2,mb,27.2856,88.0806,10.0,2017-12-02,1512258224930,https://earthquake.usgs.gov/earthquakes/eventpage/us1000bkfr
+us1000bmru,"34 km NW of P?palkoti, India",earthquake,5.1,mb,30.6339,79.1601,10.0,2017-12-06,1512573589970,https://earthquake.usgs.gov/earthquakes/eventpage/us1000bmru
+us2000c2cc,"5 km SSE of Padam, India",earthquake,4.7,mb,33.4204,76.9149,20.3,2017-12-09,1512816187020,https://earthquake.usgs.gov/earthquakes/eventpage/us2000c2cc
+us2000c2q3,"92 km E of Leh, India",earthquake,4.6,mb,34.3183,78.5677,35.55,2017-12-10,1512946735730,https://earthquake.usgs.gov/earthquakes/eventpage/us2000c2q3
+us2000c2rj,"46 km WNW of Nongstoin, India",earthquake,4.6,mb,25.725,90.8605,10.0,2017-12-11,1512963313720,https://earthquake.usgs.gov/earthquakes/eventpage/us2000c2rj
+us2000c5d1,"36 km WNW of Dhem?ji, India",earthquake,4.6,mb,27.6391,94.2556,15.94,2017-12-17,1513491641840,https://earthquake.usgs.gov/earthquakes/eventpage/us2000c5d1
+us2000clmv,"6 km ENE of Golakganj, India",earthquake,4.5,mb,26.1323,89.8746,11.47,2018-01-20,1516410867260,https://earthquake.usgs.gov/earthquakes/eventpage/us2000clmv
+us2000d4cn,Myanmar-India border region,earthquake,4.1,mb,24.5258,94.3633,49.3,2018-02-18,1518986009390,https://earthquake.usgs.gov/earthquakes/eventpage/us2000d4cn
+us1000d4p8,"36 km E of Bhadarw?h, India",earthquake,4.5,mb,33.0311,76.0989,39.8,2018-03-15,1521125604170,https://earthquake.usgs.gov/earthquakes/eventpage/us1000d4p8
+us1000d4k8,"14 km NW of Chur?ch?ndpur, India",earthquake,4.5,mb,24.4242,93.5687,55.55,2018-03-15,1521080765630,https://earthquake.usgs.gov/earthquakes/eventpage/us1000d4k8
+us1000d7b4,"15 km SSW of Goshaingaon, India",earthquake,4.0,mb,26.3137,89.9018,10.0,2018-03-21,1521673103210,https://earthquake.usgs.gov/earthquakes/eventpage/us1000d7b4
+us1000dagp,"17 km SE of Bhach?u, India",earthquake,4.2,mb,23.1716,70.4448,10.0,2018-03-28,1522276385980,https://earthquake.usgs.gov/earthquakes/eventpage/us1000dagp
+us2000dvjw,"40 km SSW of Saiha, India",earthquake,4.1,mb,22.1644,92.8036,32.09,2018-03-30,1522449207350,https://earthquake.usgs.gov/earthquakes/eventpage/us2000dvjw
+us2000dxj3,"14 km WSW of Singrauli, India",earthquake,4.6,mb,24.1313,82.5522,10.0,2018-04-10,1523369660670,https://earthquake.usgs.gov/earthquakes/eventpage/us2000dxj3
+us1000dz8g,"35 km N of Chamba, India",earthquake,4.1,mb,32.8791,76.1241,41.61,2018-05-06,1525592815300,https://earthquake.usgs.gov/earthquakes/eventpage/us1000dz8g
+us1000e99b,"69 km ENE of Sar?han, India",earthquake,4.5,mb,31.7412,78.4799,10.0,2018-05-21,1526899862750,https://earthquake.usgs.gov/earthquakes/eventpage/us1000e99b
+us1000eek9,"29 km SSW of Bok?kh?t, India",earthquake,4.0,mb,26.3926,93.5059,49.17,2018-05-25,1527279946260,https://earthquake.usgs.gov/earthquakes/eventpage/us1000eek9
+us1000eek1,"20 km NW of Mokokch?ng, India",earthquake,4.4,mb,26.4604,94.3715,59.43,2018-05-25,1527252235610,https://earthquake.usgs.gov/earthquakes/eventpage/us1000eek1
+us1000ehai,"107 km SSE of Hayuliang, India",earthquake,4.9,mww,27.1823,96.9851,38.89,2018-06-02,1527918367210,https://earthquake.usgs.gov/earthquakes/eventpage/us1000ehai
+us1000ejt1,"45 km E of Uttark?shi, India",earthquake,4.5,mb,30.7553,78.9228,10.0,2018-06-06,1528306884020,https://earthquake.usgs.gov/earthquakes/eventpage/us1000ejt1
+us1000ek9l,"43 km E of Leh, India",earthquake,4.4,mb,34.2276,78.0514,10.0,2018-06-07,1528354277700,https://earthquake.usgs.gov/earthquakes/eventpage/us1000ek9l
+us1000emwz,"206 km N of Bamboo Flat, India",earthquake,4.5,mb,13.5505,92.9769,22.79,2018-06-10,1528670307380,https://earthquake.usgs.gov/earthquakes/eventpage/us1000emwz
+us1000en44,"18 km NE of Rah?, India",earthquake,4.9,mb,26.3263,92.6686,47.34,2018-06-11,1528692830390,https://earthquake.usgs.gov/earthquakes/eventpage/us1000en44
+us1000erd6,"22 km E of Chamba, India",earthquake,4.5,mb,32.5602,76.3615,10.0,2018-06-14,1528971349470,https://earthquake.usgs.gov/earthquakes/eventpage/us1000erd6
+us1000ewlh,"9 km NE of Barkot, India",earthquake,4.4,mb,30.8612,78.2815,10.0,2018-06-14,1528936927560,https://earthquake.usgs.gov/earthquakes/eventpage/us1000ewlh
+us1000euye,"25 km NNW of Sar?han, India",earthquake,3.2,mb,31.7248,77.6864,10.0,2018-06-16,1529186795230,https://earthquake.usgs.gov/earthquakes/eventpage/us1000euye
+us1000etxu,"11 km SSW of Mangan, India",earthquake,4.4,mb,27.4201,88.4739,49.76,2018-06-17,1529248057130,https://earthquake.usgs.gov/earthquakes/eventpage/us1000etxu
+us1000ew9i,"31 km E of W?ngjing, India",earthquake,4.5,mb,24.6071,94.3727,67.38,2018-06-20,1529480666920,https://earthquake.usgs.gov/earthquakes/eventpage/us1000ew9i
+us2000fsyl,"13 km NW of Son?pat, India",earthquake,4.5,mb,29.0928,76.9296,10.0,2018-07-01,1530439622900,https://earthquake.usgs.gov/earthquakes/eventpage/us2000fsyl
+us2000g00w,"9 km N of Kotputli, India",earthquake,3.6,mb,27.7857,76.207,10.0,2018-07-08,1531023205170,https://earthquake.usgs.gov/earthquakes/eventpage/us2000g00w
+us2000gaw5,"31 km N of Uri, India",earthquake,4.2,mb,34.3623,73.9968,43.84,2018-07-21,1532201866500,https://earthquake.usgs.gov/earthquakes/eventpage/us2000gaw5
+us2000gakd,"23 km N of Uri, India",earthquake,4.5,mb,34.2911,74.0789,40.06,2018-07-21,1532164776900,https://earthquake.usgs.gov/earthquakes/eventpage/us2000gakd
+us1000gdj7,"36 km WNW of Nongstoin, India",earthquake,3.8,mb,25.6357,90.9299,10.0,2018-08-17,1534532659520,https://earthquake.usgs.gov/earthquakes/eventpage/us1000gdj7
+us1000gj5k,"6 km ENE of Gh?t?l, India",earthquake,4.5,mb,22.6926,87.7938,10.0,2018-08-28,1535461407670,https://earthquake.usgs.gov/earthquakes/eventpage/us1000gj5k
+us2000h6kg,"27 km NNW of Baikunthpur, India",earthquake,4.7,mb,23.4903,82.446,10.0,2018-09-01,1535825395250,https://earthquake.usgs.gov/earthquakes/eventpage/us2000h6kg
+us2000hgq4,"13 km WSW of Bah?durgarh, India",earthquake,4.6,mb,28.6531,76.8101,10.0,2018-09-09,1536491222910,https://earthquake.usgs.gov/earthquakes/eventpage/us2000hgq4
+us2000hbnn,"7 km NE of Kheri S?mpla, India",earthquake,3.6,mb,28.8193,76.8395,10.0,2018-09-10,1536541085880,https://earthquake.usgs.gov/earthquakes/eventpage/us2000hbnn
+us2000hckv,"54 km NE of Kishtw?r, India",earthquake,4.4,mb,33.6364,76.2087,35.0,2018-09-11,1536667541830,https://earthquake.usgs.gov/earthquakes/eventpage/us2000hckv
+us2000hd8v,"5 km NE of Sapatgr?m, India",earthquake,5.3,mww,26.3711,90.1611,10.0,2018-09-12,1536727846570,https://earthquake.usgs.gov/earthquakes/eventpage/us2000hd8v
+us1000h54v,"26 km ESE of Chur?ch?ndpur, India",earthquake,4.2,mb,24.2458,93.913,57.72,2018-09-25,1537908664790,https://earthquake.usgs.gov/earthquakes/eventpage/us1000h54v
+us2000hjlb,"29 km ESE of Go?lp?ra, India",earthquake,4.4,mb,26.0547,90.8859,10.0,2018-09-25,1537847250020,https://earthquake.usgs.gov/earthquakes/eventpage/us2000hjlb
+us1000h6dw,"52 km ENE of Phek, India",earthquake,4.2,mb,25.777,95.0062,80.14,2018-09-27,1538055347410,https://earthquake.usgs.gov/earthquakes/eventpage/us1000h6dw
+us2000i61q,"36 km ESE of Leh, India",earthquake,4.1,mb,34.0313,77.9427,10.0,2018-10-29,1540828968200,https://earthquake.usgs.gov/earthquakes/eventpage/us2000i61q
+us2000i61m,"59 km ENE of Leh, India",earthquake,4.5,mb,34.3492,78.1903,10.0,2018-10-29,1540825007190,https://earthquake.usgs.gov/earthquakes/eventpage/us2000i61m
+us1000hij3,"50 km E of Leh, India",earthquake,4.9,mww,34.2342,78.1243,10.0,2018-10-29,1540824215790,https://earthquake.usgs.gov/earthquakes/eventpage/us1000hij3
+us1000hie4,"48 km ENE of Leh, India",earthquake,4.6,mb,34.2929,78.0838,10.0,2018-10-29,1540794475360,https://earthquake.usgs.gov/earthquakes/eventpage/us1000hie4
+us1000hxdh,"103 km SSE of Hayuliang, India",earthquake,5.4,mww,27.1986,96.9185,11.0,2018-11-28,1543400226970,https://earthquake.usgs.gov/earthquakes/eventpage/us1000hxdh
+us2000iwn3,"60 km SSE of Tezu, India",earthquake,4.3,mb,27.4151,96.382,10.0,2018-12-23,1545564060090,https://earthquake.usgs.gov/earthquakes/eventpage/us2000iwn3
+us2000j0y0,"43 km E of Leh, India",earthquake,4.3,mb,34.2031,78.0505,10.0,2019-01-06,1546816242200,https://earthquake.usgs.gov/earthquakes/eventpage/us2000j0y0
+us2000j2bz,"64 km ENE of Leh, India",earthquake,4.6,mb,34.3645,78.2373,34.51,2019-01-10,1547088724640,https://earthquake.usgs.gov/earthquakes/eventpage/us2000j2bz
+us2000j8v7,"22 km E of Chur?ch?ndpur, India",earthquake,4.6,mb,24.3098,93.8919,55.87,2019-01-25,1548436028510,https://earthquake.usgs.gov/earthquakes/eventpage/us2000j8v7
+us2000j9j5,"11 km SSE of Kakching, India",earthquake,4.7,mb,24.4032,94.0239,65.34,2019-01-27,1548632756850,https://earthquake.usgs.gov/earthquakes/eventpage/us2000j9j5
+us2000j9cu,"29 km ENE of Yairipok, India",earthquake,4.7,mb,24.8046,94.3026,67.97,2019-01-27,1548564560490,https://earthquake.usgs.gov/earthquakes/eventpage/us2000j9cu
+us2000jcth,"9 km S of May?ng Imph?l, India",earthquake,4.5,mb,24.5236,93.8824,66.28,2019-02-03,1549214445350,https://earthquake.usgs.gov/earthquakes/eventpage/us2000jcth
+us2000jfur,"68 km SSE of Tezu, India",earthquake,5.0,mww,27.3345,96.3645,10.0,2019-02-10,1549768925370,https://earthquake.usgs.gov/earthquakes/eventpage/us2000jfur
+us2000jjcb,"14 km WSW of Padam, India",earthquake,4.5,mb,33.4367,76.7294,23.88,2019-02-17,1550444010280,https://earthquake.usgs.gov/earthquakes/eventpage/us2000jjcb
+us2000jj1j,"16 km WSW of Saiha, India",earthquake,4.8,mb,22.4139,92.8472,10.0,2019-02-17,1550372312530,https://earthquake.usgs.gov/earthquakes/eventpage/us2000jj1j
+us2000jkem,"4 km ENE of K?ndhla, India",earthquake,4.0,mb,29.3387,77.3166,10.0,2019-02-20,1550629774520,https://earthquake.usgs.gov/earthquakes/eventpage/us2000jkem
+us1000j959,"11 km WSW of Silvassa, India",earthquake,4.0,mb,20.2344,72.8943,10.0,2019-03-01,1551419066440,https://earthquake.usgs.gov/earthquakes/eventpage/us1000j959
+us1000jh8z,"13 km W of Govindgarh, India",earthquake,4.0,mb,27.4854,76.867,10.0,2019-03-16,1552779688160,https://earthquake.usgs.gov/earthquakes/eventpage/us1000jh8z
+us1000jjsb,"38 km WNW of Nongstoin, India",earthquake,4.4,mb,25.6452,90.9083,10.0,2019-03-21,1553178652863,https://earthquake.usgs.gov/earthquakes/eventpage/us1000jjsb
+us1000jl91,"16 km W of Chur?ch?ndpur, India",earthquake,4.6,mb,24.3186,93.5079,56.65,2019-03-25,1553517685406,https://earthquake.usgs.gov/earthquakes/eventpage/us1000jl91
+us2000ka3r,"25 km SSW of Phek, India",earthquake,5.1,mww,25.4467,94.4235,61.78,2019-04-04,1554363930378,https://earthquake.usgs.gov/earthquakes/eventpage/us2000ka3r
+us70003axc,"22 km SE of Shi Yomi, India",earthquake,5.9,mww,28.4073,94.5605,14.0,2019-04-23,1556050550777,https://earthquake.usgs.gov/earthquakes/eventpage/us70003axc
+us70003cvu,"31 km SE of Tezpur, India",earthquake,4.6,mb,26.4403,93.0258,43.81,2019-04-27,1556346422999,https://earthquake.usgs.gov/earthquakes/eventpage/us70003cvu
+us60003sb2,"18 km W of B?nkura, India",earthquake,4.7,mb,23.2123,86.8925,10.0,2019-05-26,1558847350629,https://earthquake.usgs.gov/earthquakes/eventpage/us60003sb2
+us70003vv0,"6 km SSE of ?bu, India",earthquake,4.0,mb,24.537,72.7357,10.0,2019-06-05,1559754072400,https://earthquake.usgs.gov/earthquakes/eventpage/us70003vv0
+us6000424m,"46 km N of Bamboo Flat, India",earthquake,4.9,mb,12.1229,92.709,30.0,2019-06-17,1560809999453,https://earthquake.usgs.gov/earthquakes/eventpage/us6000424m
+us700046ng,"26 km S of Koynanagar, India",earthquake,4.3,mb,17.1576,73.7769,10.0,2019-06-20,1560997026749,https://earthquake.usgs.gov/earthquakes/eventpage/us700046ng
+us70004i8m,"26 km NE of Silapathar, India",earthquake,4.4,mb,27.7834,94.8947,10.0,2019-07-02,1562026112929,https://earthquake.usgs.gov/earthquakes/eventpage/us70004i8m
+us70004pfb,"64 km NE of Bomdila, India",earthquake,4.9,mww,27.7365,92.8044,10.0,2019-07-19,1563576864714,https://earthquake.usgs.gov/earthquakes/eventpage/us70004pfb
+us70004ns7,"57 km NNE of Bomdila, India",earthquake,4.7,mb,27.7047,92.7236,10.0,2019-07-19,1563529921986,https://earthquake.usgs.gov/earthquakes/eventpage/us70004ns7
+us70004nrn,"64 km NE of Bomdila, India",earthquake,5.5,mww,27.7188,92.8302,15.0,2019-07-19,1563528135514,https://earthquake.usgs.gov/earthquakes/eventpage/us70004nrn
+us60004y1s,"99 km NW of Hayuliang, India",earthquake,4.5,mb,28.8184,95.9771,10.0,2019-07-23,1563865017384,https://earthquake.usgs.gov/earthquakes/eventpage/us60004y1s
+us60004v0j,"31 km NE of Chamba, India",earthquake,4.2,mb,32.7286,76.3907,10.0,2019-07-24,1563995831840,https://earthquake.usgs.gov/earthquakes/eventpage/us60004v0j
+us60004wux,"4 km NNW of Mush?bani, India",earthquake,4.5,mb,22.5443,86.4405,10.0,2019-07-28,1564349103314,https://earthquake.usgs.gov/earthquakes/eventpage/us60004wux
+us60004wwv,"45 km NW of Kyelang, India",earthquake,4.4,mb,32.8856,76.7183,10.0,2019-07-29,1564371232069,https://earthquake.usgs.gov/earthquakes/eventpage/us60004wwv
+us600052yn,"30 km ENE of Yairipok, India",earthquake,4.0,mb,24.7977,94.315,48.6,2019-08-04,1564877432307,https://earthquake.usgs.gov/earthquakes/eventpage/us600052yn
+us600056lz,"39 km SSE of Chur?ch?ndpur, India",earthquake,5.0,mb,24.0196,93.858,63.38,2019-08-18,1566109714730,https://earthquake.usgs.gov/earthquakes/eventpage/us600056lz
+us70005dbm,"44 km ENE of Bhadarw?h, India",earthquake,4.8,mb,33.0736,76.1758,10.0,2019-09-08,1567910072435,https://earthquake.usgs.gov/earthquakes/eventpage/us70005dbm
+us70005dl7,"43 km E of Bhadarw?h, India",earthquake,4.9,mb,32.9804,76.181,43.93,2019-09-09,1568011233517,https://earthquake.usgs.gov/earthquakes/eventpage/us70005dl7
+us60005lwz,"11 km SSW of Chur?ch?ndpur, India",earthquake,4.4,mb,24.2307,93.6361,63.66,2019-09-22,1569119484605,https://earthquake.usgs.gov/earthquakes/eventpage/us60005lwz
+us70005q55,"17 km ENE of Imph?l, India",earthquake,4.8,mb,24.8695,94.1024,59.2,2019-10-03,1570083883382,https://earthquake.usgs.gov/earthquakes/eventpage/us70005q55
+us70005ttj,"20 km NW of B?kaner, India",earthquake,4.0,mb,28.1573,73.1834,14.98,2019-10-13,1570943193866,https://earthquake.usgs.gov/earthquakes/eventpage/us70005ttj
+us60006ag4,"32 km NW of Dh?rchula, India",earthquake,4.3,mb,30.0659,80.2927,10.0,2019-11-12,1573524026426,https://earthquake.usgs.gov/earthquakes/eventpage/us60006ag4
+us60006b1v,"38 km NNW of Diphu, India",earthquake,4.7,mb,26.1728,93.3051,51.25,2019-11-13,1573650654879,https://earthquake.usgs.gov/earthquakes/eventpage/us60006b1v
+us70006d8k,"19 km W of R?par, India",earthquake,4.6,mb,23.5799,70.4585,10.0,2019-11-18,1574083868384,https://earthquake.usgs.gov/earthquakes/eventpage/us70006d8k
+us70006e7u,"200 km NW of Sabang, Indonesia",earthquake,4.4,mb,6.9197,93.8231,35.0,2019-11-20,1574221551474,https://earthquake.usgs.gov/earthquakes/eventpage/us70006e7u
+us70006b0f,"23 km SSE of Barpeta, India",earthquake,4.3,mb,26.145,91.1372,48.16,2019-11-21,1574345469692,https://earthquake.usgs.gov/earthquakes/eventpage/us70006b0f
+us60006rxd,"19 km NNW of Jawh?r, India",earthquake,4.3,mb,20.0829,73.1729,10.0,2019-12-13,1576281160214,https://earthquake.usgs.gov/earthquakes/eventpage/us60006rxd
+us60006s03,"34 km SE of Chur?ch?ndpur, India",earthquake,4.4,mb,24.0847,93.875,55.37,2019-12-16,1576465830166,https://earthquake.usgs.gov/earthquakes/eventpage/us60006s03
+us60007fyl,"32 km SW of Jaggayyapeta, India",earthquake,4.5,mb,16.6775,79.8979,10.0,2020-01-25,1579986454332,https://earthquake.usgs.gov/earthquakes/eventpage/us60007fyl
+us60007m2e,"108 km NNE of P?sigh?t, India",earthquake,4.9,mb,28.9807,95.7207,10.0,2020-02-01,1580550235801,https://earthquake.usgs.gov/earthquakes/eventpage/us60007m2e
+us70007li1,"10 km E of Abhay?puri, India",earthquake,5.0,mb,26.3386,90.7847,10.0,2020-02-08,1581166021887,https://earthquake.usgs.gov/earthquakes/eventpage/us70007li1
+us70007lc7,"29 km NE of B?geshwar, India",earthquake,4.7,mb,30.0278,79.9831,18.78,2020-02-08,1581123706831,https://earthquake.usgs.gov/earthquakes/eventpage/us70007lc7
+us600084lt,"47 km NNE of Chamba, India",earthquake,5.0,mb,32.9752,76.2474,10.0,2020-02-26,1582729448953,https://earthquake.usgs.gov/earthquakes/eventpage/us600084lt
+us60008612,"48 km NNE of Chamba, India",earthquake,4.2,mb,32.9646,76.3114,10.0,2020-02-28,1582888031020,https://earthquake.usgs.gov/earthquakes/eventpage/us60008612
+us60008735,"5 km SW of Kh?rupatia, India",earthquake,4.2,mb,26.4904,92.1052,45.39,2020-02-29,1583006726893,https://earthquake.usgs.gov/earthquakes/eventpage/us60008735
+us60008dp6,"125 km ENE of Man?li, India",earthquake,4.0,mb,32.568,78.4627,10.0,2020-03-11,1583936371898,https://earthquake.usgs.gov/earthquakes/eventpage/us60008dp6
+us70008h7l,"15 km N of Chamba, India",earthquake,4.5,mb,32.697,76.144,10.0,2020-03-27,1585309618989,https://earthquake.usgs.gov/earthquakes/eventpage/us70008h7l
+us70008idc,"53 km NNE of Chamba, India",earthquake,4.3,mb,32.9731,76.4202,10.0,2020-03-29,1585505865513,https://earthquake.usgs.gov/earthquakes/eventpage/us70008idc
+us70008pdi,"25 km S of Tezpur, India",earthquake,4.5,mb,26.4085,92.7724,46.31,2020-04-05,1586109030477,https://earthquake.usgs.gov/earthquakes/eventpage/us70008pdi
+us70008s0k,"22 km NNW of B?nkura, India",earthquake,4.0,mb,23.4203,86.989,10.0,2020-04-08,1586325237175,https://earthquake.usgs.gov/earthquakes/eventpage/us70008s0k
+us70008utq,"Haryana-Delhi-Uttar Pradesh region, India",earthquake,3.8,mb,28.8336,77.3589,10.0,2020-04-12,1586693702191,https://earthquake.usgs.gov/earthquakes/eventpage/us70008utq
+us60009as6,"58 km N of Ziro, India",earthquake,4.1,mb,28.1205,93.9189,10.0,2020-04-17,1587121151292,https://earthquake.usgs.gov/earthquakes/eventpage/us60009as6
+us70009ebf,"6 km ESE of Loni, India",earthquake,3.7,mb,28.7268,77.3516,10.0,2020-05-10,1589098527178,https://earthquake.usgs.gov/earthquakes/eventpage/us70009ebf
+us70009edv,"15 km NNE of Yairipok, India",earthquake,4.6,mb,24.8084,94.1112,63.54,2020-05-11,1589236775471,https://earthquake.usgs.gov/earthquakes/eventpage/us70009edv
+us70009q28,"13 km SSW of Kakching, India",earthquake,5.1,mww,24.3856,93.9197,57.89,2020-05-25,1590417737395,https://earthquake.usgs.gov/earthquakes/eventpage/us70009q28
+us6000a1wn,"Uttar Pradesh, India",earthquake,4.2,mb,29.1724,77.0219,10.0,2020-05-29,1590766721657,https://earthquake.usgs.gov/earthquakes/eventpage/us6000a1wn
+us6000a6l9,"89 km SSW of Port Blair, India",earthquake,4.7,mb,10.8899,92.5217,8.42,2020-05-31,1590930238927,https://earthquake.usgs.gov/earthquakes/eventpage/us6000a6l9
+us6000abp7,"9 km N of Bhach?u, India",earthquake,5.1,mb,23.3821,70.3548,10.0,2020-06-14,1592145788390,https://earthquake.usgs.gov/earthquakes/eventpage/us6000abp7
+us6000acfz,"5 km SSE of K?ndla, India",earthquake,3.8,mb,22.9861,70.2272,10.0,2020-06-15,1592206055084,https://earthquake.usgs.gov/earthquakes/eventpage/us6000acfz
+us6000ag4u,"22 km E of North Vanlaiphai, India",earthquake,5.6,mww,23.1449,93.2856,10.84,2020-06-21,1592779252633,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ag4u
+us6000afvf,"22 km ESE of Darlawn, India",earthquake,4.9,mww,23.9075,93.1135,41.6,2020-06-21,1592736385514,https://earthquake.usgs.gov/earthquakes/eventpage/us6000afvf
+us6000ahfx,"12 km SE of Darlawn, India",earthquake,3.6,mb,23.9312,93.0128,10.0,2020-06-23,1592920052941,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ahfx
+us7000aabs,"23 km ENE of North Vanlaiphai, India",earthquake,4.8,mb,23.1939,93.2827,4.24,2020-06-24,1593027883473,https://earthquake.usgs.gov/earthquakes/eventpage/us7000aabs
+us6000ahkj,"21 km ENE of North Vanlaiphai, India",earthquake,4.5,mb,23.206,93.2628,4.58,2020-06-24,1592965953683,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ahkj
+us7000ahew,"133 km N of Bamboo Flat, India",earthquake,4.2,mb,12.9095,92.6873,10.0,2020-06-28,1593314781339,https://earthquake.usgs.gov/earthquakes/eventpage/us7000ahew
+us7000afay,"21 km NE of Bhadarw?h, India",earthquake,4.7,mb,33.1193,75.8744,43.89,2020-06-30,1593540148856,https://earthquake.usgs.gov/earthquakes/eventpage/us7000afay
+us7000aeua,"19 km SE of Kishtw?r, India",earthquake,4.2,mb,33.195,75.926,46.75,2020-06-30,1593487618130,https://earthquake.usgs.gov/earthquakes/eventpage/us7000aeua
+us7000ak4u,"21 km E of Bhadarw?h, India",earthquake,4.6,mb,32.998,75.9509,10.0,2020-07-02,1593675637191,https://earthquake.usgs.gov/earthquakes/eventpage/us7000ak4u
+us7000ahde,"9 km NNW of B?wal, India",earthquake,4.3,mb,28.142,76.5366,30.38,2020-07-03,1593783049114,https://earthquake.usgs.gov/earthquakes/eventpage/us7000ahde
+us7000ah74,"27 km ESE of Khawhai, India",earthquake,4.6,mb,23.2815,93.3716,10.0,2020-07-03,1593767143564,https://earthquake.usgs.gov/earthquakes/eventpage/us7000ah74
+us7000ai9b,"24 km E of North Vanlaiphai, India",earthquake,4.8,mb,23.1732,93.2967,10.0,2020-07-05,1593950194519,https://earthquake.usgs.gov/earthquakes/eventpage/us7000ai9b
+us6000b54f,"18 km WSW of Hail?k?ndi, India",earthquake,4.4,mb,24.6068,92.3957,39.62,2020-07-16,1594866458675,https://earthquake.usgs.gov/earthquakes/eventpage/us6000b54f
+us7000apfs,"20 km E of R?jkot, India",earthquake,4.1,mb,22.2558,70.9928,10.0,2020-07-16,1594865429094,https://earthquake.usgs.gov/earthquakes/eventpage/us7000apfs
+us6000b2u6,"20 km WSW of Hail?k?ndi, India",earthquake,4.3,mb,24.6057,92.3782,39.89,2020-07-17,1595026538710,https://earthquake.usgs.gov/earthquakes/eventpage/us6000b2u6
+us7000aqg3,"25 km E of North Vanlaiphai, India",earthquake,5.1,mww,23.1162,93.3092,10.0,2020-07-17,1595003633474,https://earthquake.usgs.gov/earthquakes/eventpage/us7000aqg3
+us6000b5cc,"25 km ESE of Khawhai, India",earthquake,4.8,mb,23.2575,93.3418,10.0,2020-07-28,1595947129984,https://earthquake.usgs.gov/earthquakes/eventpage/us6000b5cc
+us6000bcmi,"31 km ESE of Chur?ch?ndpur, India",earthquake,4.3,mb,24.2129,93.9507,59.16,2020-08-11,1597154273226,https://earthquake.usgs.gov/earthquakes/eventpage/us6000bcmi
+us6000bei5,"23 km E of North Vanlaiphai, India",earthquake,4.2,mb,23.1226,93.2923,10.0,2020-08-14,1597367288090,https://earthquake.usgs.gov/earthquakes/eventpage/us6000bei5
+us7000bd2a,"13 km W of Kar?mpur, India",earthquake,4.0,mb,23.965,88.4834,10.0,2020-08-26,1598408643662,https://earthquake.usgs.gov/earthquakes/eventpage/us7000bd2a
+us7000bdpj,"18 km ESE of North Vanlaiphai, India",earthquake,4.5,mb,23.0656,93.2324,10.0,2020-08-27,1598534240608,https://earthquake.usgs.gov/earthquakes/eventpage/us7000bdpj
+us7000bdnu,"26 km E of North Vanlaiphai, India",earthquake,5.3,mww,23.1636,93.3258,10.0,2020-08-27,1598530035628,https://earthquake.usgs.gov/earthquakes/eventpage/us7000bdnu
+us6000bzfi,"21 km W of H?jo, India",earthquake,4.4,mb,26.2803,91.3167,39.62,2020-09-21,1600718314584,https://earthquake.usgs.gov/earthquakes/eventpage/us6000bzfi
+us6000bzub,"1 km WSW of Srinagar, India",earthquake,4.4,mb,34.0837,74.7947,10.0,2020-09-22,1600791029177,https://earthquake.usgs.gov/earthquakes/eventpage/us6000bzub
+us6000c1i2,"56 km ESE of Leh, India",earthquake,3.8,mb,34.0161,78.1669,10.0,2020-09-25,1601057675455,https://earthquake.usgs.gov/earthquakes/eventpage/us6000c1i2
+us6000c13w,"58 km E of Leh, India",earthquake,5.3,mww,34.2487,78.2058,10.0,2020-09-25,1601031433221,https://earthquake.usgs.gov/earthquakes/eventpage/us6000c13w
+us6000c1ja,"40 km NNW of Bandipura, India",earthquake,4.6,mb,34.7214,74.4055,10.0,2020-09-26,1601101920651,https://earthquake.usgs.gov/earthquakes/eventpage/us6000c1ja
+us6000c1yn,"52 km E of Leh, India",earthquake,5.0,mww,34.1448,78.1519,10.0,2020-09-27,1601227662182,https://earthquake.usgs.gov/earthquakes/eventpage/us6000c1yn
+us6000c222,"12 km SE of Kishtw?r, India",earthquake,4.6,mb,33.229,75.8586,10.0,2020-09-28,1601269954992,https://earthquake.usgs.gov/earthquakes/eventpage/us6000c222
+us6000c584,"21 km WSW of H?jo, India",earthquake,4.2,mb,26.2024,91.3108,44.3,2020-10-03,1601739377754,https://earthquake.usgs.gov/earthquakes/eventpage/us6000c584
+us6000c688,"27 km E of Phek, India",earthquake,4.6,mb,25.643,94.7776,61.51,2020-10-06,1602021774378,https://earthquake.usgs.gov/earthquakes/eventpage/us6000c688
+us6000c7ce,"33 km WNW of Moir?ng, India",earthquake,5.5,mww,24.6661,93.4997,53.0,2020-10-10,1602351480765,https://earthquake.usgs.gov/earthquakes/eventpage/us6000c7ce
+us7000c8na,"53 km E of Leh, India",earthquake,4.5,mb,34.1948,78.1585,10.0,2020-10-31,1604163580590,https://earthquake.usgs.gov/earthquakes/eventpage/us7000c8na
+us7000c9e3,"30 km NNW of Nongstoin, India",earthquake,4.5,mb,25.7773,91.1728,10.0,2020-11-02,1604346197105,https://earthquake.usgs.gov/earthquakes/eventpage/us7000c9e3
+us7000cbmi,"24 km N of Kishtw?r, India",earthquake,4.6,mb,33.5339,75.7388,10.0,2020-11-06,1604703557399,https://earthquake.usgs.gov/earthquakes/eventpage/us7000cbmi
+us7000cc8r,"27 km E of Kosamba, India",earthquake,3.9,mb,21.5017,73.219,10.0,2020-11-07,1604743762561,https://earthquake.usgs.gov/earthquakes/eventpage/us7000cc8r
+us7000cc3t,eastern Kashmir,earthquake,4.4,mb,33.4944,75.735,10.0,2020-11-08,1604841985069,https://earthquake.usgs.gov/earthquakes/eventpage/us7000cc3t
+us7000cduh,"39 km SE of Kakching, India",earthquake,4.3,mb,24.2021,94.1977,65.34,2020-11-08,1604827962842,https://earthquake.usgs.gov/earthquakes/eventpage/us7000cduh
+us7000cc28,"63 km NNW of Hayuliang, India",earthquake,4.3,mb,28.6287,96.3987,10.0,2020-11-08,1604826743801,https://earthquake.usgs.gov/earthquakes/eventpage/us7000cc28
+us6000crc4,"10 km NE of Seoni, India",earthquake,4.3,mb,22.1407,79.6342,10.0,2020-11-21,1605989703902,https://earthquake.usgs.gov/earthquakes/eventpage/us6000crc4
+us6000crdq,"5 km WNW of Tuensang, India",earthquake,4.3,mb,26.2945,94.7728,60.63,2020-11-22,1606015760994,https://earthquake.usgs.gov/earthquakes/eventpage/us6000crdq
+us7000cr0b,"2 km ESE of Pulwama, India",earthquake,4.2,mb,33.866,74.9266,10.0,2020-12-09,1607551054387,https://earthquake.usgs.gov/earthquakes/eventpage/us7000cr0b
+us7000cptt,"9 km WSW of Go?lp?ra, India",earthquake,4.3,mb,26.1291,90.5453,10.0,2020-12-10,1607619407765,https://earthquake.usgs.gov/earthquakes/eventpage/us7000cptt
+us7000cryp,"5 km ENE of Deoli, India",earthquake,3.8,mb,28.5188,77.2852,10.0,2020-12-17,1608229008782,https://earthquake.usgs.gov/earthquakes/eventpage/us7000cryp
+us6000d65h,"93 km SSE of Hayuliang, India",earthquake,4.5,mb,27.3034,96.9396,10.0,2020-12-26,1609019295074,https://earthquake.usgs.gov/earthquakes/eventpage/us6000d65h
+us6000d71u,"35 km W of Kyelang, India",earthquake,4.5,mb,32.521,76.6552,22.64,2021-01-09,1610203910407,https://earthquake.usgs.gov/earthquakes/eventpage/us6000d71u
+us6000d7f5,"16 km W of Kishtw?r, India",earthquake,5.1,mb,33.3042,75.5872,10.0,2021-01-11,1610373723048,https://earthquake.usgs.gov/earthquakes/eventpage/us6000d7f5
+us6000d7f2,"13 km NNW of Kishtw?r, India",earthquake,4.1,mb,33.4274,75.7158,10.0,2021-01-11,1610373552570,https://earthquake.usgs.gov/earthquakes/eventpage/us6000d7f2
+us6000d82z,"38 km ENE of Lakhipur, India",earthquake,4.2,mb,24.8799,93.3739,10.0,2021-01-13,1610565333854,https://earthquake.usgs.gov/earthquakes/eventpage/us6000d82z
+us6000ddgp,"52 km NE of Yairipok, India",earthquake,4.1,mb,24.9512,94.4749,47.39,2021-01-31,1612123464547,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ddgp
+us6000de6k,"65 km E of Leh, India",earthquake,4.5,mb,34.26,78.2819,10.0,2021-02-03,1612362589946,https://earthquake.usgs.gov/earthquakes/eventpage/us6000de6k
+us6000didl,"9 km ENE of Dhekiajuli, India",earthquake,4.6,mb,26.7322,92.5712,18.67,2021-02-17,1613564686809,https://earthquake.usgs.gov/earthquakes/eventpage/us6000didl
+us6000dxfb,"10 km SSE of Dhekiajuli, India",earthquake,4.2,mb,26.6195,92.5148,10.0,2021-03-21,1616329357682,https://earthquake.usgs.gov/earthquakes/eventpage/us6000dxfb
+us6000dxmx,"63 km WSW of Shi Yomi, India",earthquake,4.6,mb,28.2935,93.7808,10.0,2021-03-22,1616427644570,https://earthquake.usgs.gov/earthquakes/eventpage/us6000dxmx
+us6000dwue,"47 km NNE of Bomdila, India",earthquake,5.0,mww,27.6289,92.6692,29.81,2021-03-26,1616785327885,https://earthquake.usgs.gov/earthquakes/eventpage/us6000dwue
+us6000dzbe,"15 km E of Odl?b?ri, India",earthquake,3.9,mb,26.8176,88.7828,10.0,2021-04-06,1617673015618,https://earthquake.usgs.gov/earthquakes/eventpage/us6000dzbe
+us7000dybj,"4 km N of Dhekiajuli, India",earthquake,4.8,mb,26.7477,92.4849,38.21,2021-04-28,1619639453770,https://earthquake.usgs.gov/earthquakes/eventpage/us7000dybj
+us7000e0d3,"7 km NNE of Dhekiajuli, India",earthquake,4.2,mb,26.7662,92.5133,35.0,2021-04-28,1619606007953,https://earthquake.usgs.gov/earthquakes/eventpage/us7000e0d3
+us7000e0c4,"13 km W of Rang?p?ra, India",earthquake,4.4,mb,26.8262,92.5371,35.0,2021-04-28,1619577800811,https://earthquake.usgs.gov/earthquakes/eventpage/us7000e0c4
+us7000dy3r,"6 km NE of Dhekiajuli, India",earthquake,5.0,mb,26.7489,92.5136,35.0,2021-04-28,1619577181489,https://earthquake.usgs.gov/earthquakes/eventpage/us7000dy3r
+us7000dy3b,"8 km NNW of Dhekiajuli, India",earthquake,6.0,mww,26.7813,92.4565,34.0,2021-04-28,1619576486212,https://earthquake.usgs.gov/earthquakes/eventpage/us7000dy3b
+us7000e24v,"1 km S of Udalguri, India",earthquake,4.0,mb,26.7384,92.0993,47.0,2021-05-05,1620222732421,https://earthquake.usgs.gov/earthquakes/eventpage/us7000e24v
+us7000e2dg,"12 km S of Dhekiajuli, India",earthquake,4.2,mb,26.5945,92.4813,48.29,2021-05-06,1620277215741,https://earthquake.usgs.gov/earthquakes/eventpage/us7000e2dg
+us7000e1n0,"7 km N of Dhekiajuli, India",earthquake,3.8,mb,26.774,92.4738,10.0,2021-05-09,1620585683049,https://earthquake.usgs.gov/earthquakes/eventpage/us7000e1n0
+us7000e3ar,"5 km N of Dhekiajuli, India",earthquake,4.4,mb,26.753,92.4736,43.8,2021-05-15,1621047836663,https://earthquake.usgs.gov/earthquakes/eventpage/us7000e3ar
+us7000e42g,"6 km SW of Dhekiajuli, India",earthquake,4.4,mb,26.6713,92.4258,49.81,2021-05-18,1621339381251,https://earthquake.usgs.gov/earthquakes/eventpage/us7000e42g
+us7000e5kt,"45 km NW of Josh?math, India",earthquake,4.5,mb,30.8764,79.2707,10.0,2021-05-23,1621796499963,https://earthquake.usgs.gov/earthquakes/eventpage/us7000e5kt
+us6000efkb,"167 km N of Bamboo Flat, India",earthquake,4.5,mb,13.2087,92.8437,10.0,2021-05-25,1621952077433,https://earthquake.usgs.gov/earthquakes/eventpage/us6000efkb
+us6000efyu,"16 km WSW of Dhekiajuli, India",earthquake,4.4,mb,26.6343,92.326,52.85,2021-05-30,1622364787964,https://earthquake.usgs.gov/earthquakes/eventpage/us6000efyu
+us6000eg46,"17 km WNW of Dhekiajuli, India",earthquake,4.2,mb,26.7632,92.3186,34.13,2021-05-31,1622434849211,https://earthquake.usgs.gov/earthquakes/eventpage/us6000eg46
+us7000eclt,"17 km WNW of T?lcher, India",earthquake,3.9,mb,21.0204,85.0848,10.0,2021-06-12,1623522688860,https://earthquake.usgs.gov/earthquakes/eventpage/us7000eclt
+us7000edyb,"8 km WSW of Dhekiajuli, India",earthquake,4.5,mb,26.6776,92.3948,43.65,2021-06-17,1623962081304,https://earthquake.usgs.gov/earthquakes/eventpage/us7000edyb
+us7000ee8m,"4 km NNW of Dhekiajuli, India",earthquake,4.5,mb,26.7357,92.4583,42.09,2021-06-18,1624045052258,https://earthquake.usgs.gov/earthquakes/eventpage/us7000ee8m
+us6000eqdp,"60 km ENE of Leh, India",earthquake,4.8,mb,34.2781,78.2208,10.0,2021-06-28,1624840835259,https://earthquake.usgs.gov/earthquakes/eventpage/us6000eqdp
+us6000eqyg,"68 km NNE of Leh, India",earthquake,3.7,mb,34.6873,77.9908,10.0,2021-06-29,1624994675052,https://earthquake.usgs.gov/earthquakes/eventpage/us6000eqyg
+us7000eiwa,"7 km WNW of Kharkhauda, India",earthquake,3.9,mb,28.9016,76.839,10.0,2021-07-05,1625504815336,https://earthquake.usgs.gov/earthquakes/eventpage/us7000eiwa
+us7000ej9c,"8 km SSE of Lakhipur, India",earthquake,5.3,mb,25.9603,90.3499,10.0,2021-07-07,1625627724246,https://earthquake.usgs.gov/earthquakes/eventpage/us7000ej9c
+us6000etjs,"11 km ESE of Lakhipur, India",earthquake,4.3,mb,25.9749,90.3995,10.0,2021-07-09,1625816783848,https://earthquake.usgs.gov/earthquakes/eventpage/us6000etjs
+us6000ezhw,"79 km E of Leh, India",earthquake,4.3,mb,34.0777,78.4395,10.0,2021-07-21,1626840105956,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ezhw
+us6000eyy4,"7 km NE of Gyalshing, India",earthquake,4.5,mb,27.3429,88.3092,10.0,2021-07-25,1627225761630,https://earthquake.usgs.gov/earthquakes/eventpage/us6000eyy4
+us6000ez3j,"38 km E of W?ngjing, India",earthquake,4.9,mb,24.5824,94.4421,66.82,2021-07-26,1627275810783,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ez3j
+us6000f3yt,"3 km SSE of R?ipur, India",earthquake,3.6,mb,30.2767,78.1005,10.0,2021-08-10,1628583166310,https://earthquake.usgs.gov/earthquakes/eventpage/us6000f3yt
+us6000f7jj,"39 km E of W?ngjing, India",earthquake,4.9,mb,24.6509,94.4519,63.33,2021-08-17,1629214344925,https://earthquake.usgs.gov/earthquakes/eventpage/us6000f7jj
+us7000fa6y,"15 km WNW of P?palkoti, India",earthquake,4.7,mb,30.4791,79.282,10.0,2021-09-11,1631320110709,https://earthquake.usgs.gov/earthquakes/eventpage/us7000fa6y
+us7000fanp,"52 km NW of Padam, India",earthquake,4.3,mb,33.7409,76.4233,10.0,2021-09-13,1631504807551,https://earthquake.usgs.gov/earthquakes/eventpage/us7000fanp
+us7000fcme,"74 km N of Hayuliang, India",earthquake,4.7,mb,28.7353,96.4223,10.0,2021-09-19,1632044190254,https://earthquake.usgs.gov/earthquakes/eventpage/us7000fcme
+us6000fuwm,"7 km ENE of Sh?h?b?d, India",earthquake,4.3,mb,17.1543,77.0051,10.0,2021-10-11,1633969478865,https://earthquake.usgs.gov/earthquakes/eventpage/us6000fuwm
+us6000fw6m,"17 km E of Chur?ch?ndpur, India",earthquake,4.0,mb,24.3171,93.8462,45.78,2021-10-16,1634348785233,https://earthquake.usgs.gov/earthquakes/eventpage/us6000fw6m
+us6000fwrl,"19 km W of Saiha, India",earthquake,4.8,mb,22.5257,92.7906,35.0,2021-10-19,1634604249237,https://earthquake.usgs.gov/earthquakes/eventpage/us6000fwrl
+us6000fxih,"29 km SSW of Padam, India",earthquake,4.6,mb,33.2123,76.8049,10.0,2021-10-26,1635208328893,https://earthquake.usgs.gov/earthquakes/eventpage/us6000fxih
+us7000fq4k,"27 km SSW of Padam, India",earthquake,4.2,mb,33.2438,76.7582,10.0,2021-10-30,1635611349837,https://earthquake.usgs.gov/earthquakes/eventpage/us7000fq4k
+us7000fsqj,"9 km WSW of Rang?p?ra, India",earthquake,4.4,mb,26.7969,92.5824,10.0,2021-11-04,1636001344009,https://earthquake.usgs.gov/earthquakes/eventpage/us7000fsqj
+us7000fs8a,"17 km ESE of Gangtok, India",earthquake,4.6,mb,27.271,88.7826,10.0,2021-11-07,1636302046399,https://earthquake.usgs.gov/earthquakes/eventpage/us7000fs8a
+us7000fsnw,"89 km NE of Sar?han, India",earthquake,4.6,mb,31.9939,78.5517,10.0,2021-11-09,1636455447886,https://earthquake.usgs.gov/earthquakes/eventpage/us7000fsnw
+us7000fvkc,"20 km SSW of Jalor, India",earthquake,4.4,mb,25.1721,72.5323,10.0,2021-11-19,1637355376978,https://earthquake.usgs.gov/earthquakes/eventpage/us7000fvkc
+us7000fvpf,"21 km SSW of Pal?sb?ri, India",earthquake,4.2,mb,25.9374,91.4838,10.0,2021-11-20,1637394129082,https://earthquake.usgs.gov/earthquakes/eventpage/us7000fvpf
+us7000fwgt,"9 km NNE of Seoni, India",earthquake,4.3,mb,31.3163,77.1736,10.0,2021-11-23,1637685118690,https://earthquake.usgs.gov/earthquakes/eventpage/us7000fwgt
+us7000g9wt,"214 km NW of Sabang, Indonesia",earthquake,4.3,mb,7.064,93.7676,44.6,2021-12-27,1640579428474,https://earthquake.usgs.gov/earthquakes/eventpage/us7000g9wt
+us7000gakz,"18 km WNW of Dh?rchula, India",earthquake,4.5,mb,29.9056,80.3449,10.0,2021-12-29,1640804899232,https://earthquake.usgs.gov/earthquakes/eventpage/us7000gakz
+us7000g8yg,Kashmir-India border region,earthquake,4.3,mb,33.0339,76.074,40.06,2022-01-04,1641316552331,https://earthquake.usgs.gov/earthquakes/eventpage/us7000g8yg
+us7000gbng,"155 km NNE of Bamboo Flat, India",earthquake,4.7,mb,13.0711,93.0237,35.0,2022-01-04,1641258867164,https://earthquake.usgs.gov/earthquakes/eventpage/us7000gbng
+us7000gbfz,"48 km NNE of Imph?l, India",earthquake,4.5,mb,25.22,94.1077,13.28,2022-01-12,1642020417971,https://earthquake.usgs.gov/earthquakes/eventpage/us7000gbfz
+us7000gez7,"49 km N of Imph?l, India",earthquake,4.6,mb,25.2468,93.8695,10.0,2022-01-16,1642367362262,https://earthquake.usgs.gov/earthquakes/eventpage/us7000gez7
+us7000gcs1,"36 km SSW of Chur?ch?ndpur, India",earthquake,4.5,mb,24.0361,93.5196,60.79,2022-01-18,1642472535803,https://earthquake.usgs.gov/earthquakes/eventpage/us7000gcs1
+us7000ge0w,"16 km SE of Kishtw?r, India",earthquake,4.1,mb,33.2225,75.9072,10.0,2022-01-21,1642800218467,https://earthquake.usgs.gov/earthquakes/eventpage/us7000ge0w
+us7000gen0,"21 km NW of Dh?rchula, India",earthquake,4.0,mb,29.9803,80.3548,10.0,2022-01-24,1643053139306,https://earthquake.usgs.gov/earthquakes/eventpage/us7000gen0
+us7000gidp,"24 km E of Sar?han, India",earthquake,4.2,mb,31.5122,78.0555,10.0,2022-02-06,1644127052293,https://earthquake.usgs.gov/earthquakes/eventpage/us7000gidp
+us7000gn46,"9 km SE of Sar?han, India",earthquake,4.2,mb,31.4596,77.8709,10.0,2022-02-23,1645590504354,https://earthquake.usgs.gov/earthquakes/eventpage/us7000gn46
+us6000h0l1,"17 km NNE of Dharamsala, India",earthquake,3.6,mb,32.3654,76.3939,10.0,2022-02-25,1645774143263,https://earthquake.usgs.gov/earthquakes/eventpage/us6000h0l1
+us7000gwn4,"30 km WNW of Imph?l, India",earthquake,4.4,mb,24.8691,93.6502,40.97,2022-03-18,1647582018475,https://earthquake.usgs.gov/earthquakes/eventpage/us7000gwn4
+us7000h0w1,"16 km N of Barkot, India",earthquake,4.3,mb,30.9544,78.2383,10.0,2022-04-09,1649503353744,https://earthquake.usgs.gov/earthquakes/eventpage/us7000h0w1
+us7000h63j,"166 km NNE of Bamboo Flat, India",earthquake,4.5,mb,13.1672,93.0378,42.04,2022-04-30,1651340045382,https://earthquake.usgs.gov/earthquakes/eventpage/us7000h63j
+us7000h8ii,"16 km NW of Dh?rchula, India",earthquake,4.9,mb,29.9682,80.4219,33.06,2022-05-11,1652243591628,https://earthquake.usgs.gov/earthquakes/eventpage/us7000h8ii
+us6000hmcp,"20 km NNE of Chamba, India",earthquake,4.6,mb,32.7165,76.2415,10.0,2022-05-13,1652408202668,https://earthquake.usgs.gov/earthquakes/eventpage/us6000hmcp
+us6000hld3,"9 km NNE of Morigaon, India",earthquake,4.1,mb,26.3342,92.3725,10.0,2022-05-15,1652631424821,https://earthquake.usgs.gov/earthquakes/eventpage/us6000hld3
+us7000hkq7,"11 km SE of Rohtak, India",earthquake,3.7,mb,28.8231,76.6692,10.0,2022-06-27,1656370190675,https://earthquake.usgs.gov/earthquakes/eventpage/us7000hkq7
+us6000i2nr,"41 km NE of Ziro, India",earthquake,4.3,mb,27.8815,94.1134,10.0,2022-07-08,1657254625912,https://earthquake.usgs.gov/earthquakes/eventpage/us6000i2nr
+us6000i13p,"Karnataka, India",earthquake,4.5,mb,16.9254,75.7188,10.0,2022-07-09,1657327922519,https://earthquake.usgs.gov/earthquakes/eventpage/us6000i13p
+us6000i1hw,"15 km NNW of Baikunthpur, India",earthquake,4.6,mb,23.3845,82.4802,10.0,2022-07-11,1657507201281,https://earthquake.usgs.gov/earthquakes/eventpage/us6000i1hw
+us6000i7rv,"5 km NW of Uttark?shi, India",earthquake,4.0,mb,30.7594,78.396,20.888,2022-07-24,1658646414744,https://earthquake.usgs.gov/earthquakes/eventpage/us6000i7rv
+us7000htji,"25 km NE of Khawhai, India",earthquake,4.6,mb,23.5693,93.2709,42.7,2022-07-26,1658848423440,https://earthquake.usgs.gov/earthquakes/eventpage/us7000htji
+us6000i69p,"14 km NNW of Baikunthpur, India",earthquake,4.7,mb,23.3819,82.5056,9.957,2022-07-28,1659036406105,https://earthquake.usgs.gov/earthquakes/eventpage/us6000i69p
+us6000ic7w,"12 km NE of Dhaurahra, India",earthquake,4.9,mb,28.0619,81.1968,10.0,2022-08-19,1660938162048,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ic7w
+us6000icvq,"11 km SE of Kishtw?r, India",earthquake,4.0,mb,33.2367,75.8439,10.0,2022-08-22,1661201428977,https://earthquake.usgs.gov/earthquakes/eventpage/us6000icvq
+us7000i23w,"16 km E of Doda, India",earthquake,4.2,mb,33.1509,75.7219,10.0,2022-08-24,1661362461884,https://earthquake.usgs.gov/earthquakes/eventpage/us7000i23w
+us7000i5q7,"113 km NNW of Hayuliang, India",earthquake,4.2,mb,29.024,96.1153,10.0,2022-08-29,1661777642976,https://earthquake.usgs.gov/earthquakes/eventpage/us7000i5q7
+us7000i935,"105 km NNE of P?sigh?t, India",earthquake,4.5,mb,28.8975,95.861,10.0,2022-09-18,1663505875916,https://earthquake.usgs.gov/earthquakes/eventpage/us7000i935
+us6000itig,"17 km NW of Baikunthpur, India",earthquake,4.9,mb,23.3661,82.4336,10.0,2022-10-13,1665705502572,https://earthquake.usgs.gov/earthquakes/eventpage/us6000itig
+us7000ilc3,"31 km NNW of Kar?mganj, India",earthquake,4.2,mb,25.1215,92.205,10.0,2022-10-30,1667141106392,https://earthquake.usgs.gov/earthquakes/eventpage/us7000ilc3
+us7000imin,"13 km SE of Barela, India",earthquake,4.3,mb,23.0012,80.1303,10.0,2022-11-01,1667272433303,https://earthquake.usgs.gov/earthquakes/eventpage/us7000imin
+us7000imtm,"Uttaranchal, India",earthquake,4.6,mb,30.7102,78.5669,22.322,2022-11-06,1667703783944,https://earthquake.usgs.gov/earthquakes/eventpage/us7000imtm
+us7000ine2,"26 km WNW of Dh?rchula, India",earthquake,4.4,mb,29.9803,80.2903,22.974,2022-11-09,1667955434321,https://earthquake.usgs.gov/earthquakes/eventpage/us7000ine2
+us7000inqd,"16 km SSE of Shi Yomi, India",earthquake,5.5,mww,28.3835,94.4118,15.0,2022-11-10,1668056465611,https://earthquake.usgs.gov/earthquakes/eventpage/us7000inqd
+us7000iq4z,"13 km WSW of Kulu, India",earthquake,4.4,mb,31.8986,76.9792,10.0,2022-11-16,1668614573870,https://earthquake.usgs.gov/earthquakes/eventpage/us7000iq4z
+us7000j1aj,"Haryana, India",earthquake,4.1,mb,28.7191,76.6286,10.0,2022-12-31,1672516181613,https://earthquake.usgs.gov/earthquakes/eventpage/us7000j1aj
+us7000j2v1,"25 km N of Bamboo Flat, India",earthquake,4.2,mb,11.9253,92.6851,40.216,2023-01-07,1673126316723,https://earthquake.usgs.gov/earthquakes/eventpage/us7000j2v1
+us7000j4s0,India-Bangladesh border region,earthquake,4.1,mb,23.5913,92.4156,10.0,2023-01-16,1673900412456,https://earthquake.usgs.gov/earthquakes/eventpage/us7000j4s0
+us7000j6c8,"12 km NE of Lakhipur, India",earthquake,5.1,mb,24.8836,93.079,10.0,2023-01-23,1674481322771,https://earthquake.usgs.gov/earthquakes/eventpage/us7000j6c8
+us6000jltv,"33 km NE of Tura, India",earthquake,4.0,mb,25.7328,90.4362,36.679,2023-01-26,1674698398723,https://earthquake.usgs.gov/earthquakes/eventpage/us6000jltv
+us6000jngh,"31 km SSE of Tezpur, India",earthquake,4.2,mb,26.3749,92.9259,10.0,2023-02-12,1676198894855,https://earthquake.usgs.gov/earthquakes/eventpage/us6000jngh
+us6000jpaj,"18 km SE of Cherrapunji, India",earthquake,4.3,mb,25.1917,91.8394,57.099,2023-02-16,1676519788218,https://earthquake.usgs.gov/earthquakes/eventpage/us6000jpaj
+us7000jhnb,"25 km NE of Tura, India",earthquake,4.3,mb,25.6554,90.4081,10.0,2023-02-26,1677385193486,https://earthquake.usgs.gov/earthquakes/eventpage/us7000jhnb
+us6000k0lk,"Manipur, India region",earthquake,4.4,mb,24.1675,93.794,78.995,2023-03-24,1679628162572,https://earthquake.usgs.gov/earthquakes/eventpage/us6000k0lk
+us6000k2fw,"20 km SE of Lakhipur, India",earthquake,4.4,mb,25.8896,90.446,10.0,2023-04-03,1680510124572,https://earthquake.usgs.gov/earthquakes/eventpage/us6000k2fw
+us6000k3n5,Nepal-India border region,earthquake,4.0,mb,26.0018,87.3828,10.0,2023-04-12,1681257908100,https://earthquake.usgs.gov/earthquakes/eventpage/us6000k3n5
+us6000kau8,"Uttaranchal, India",earthquake,4.2,mb,30.5173,79.0377,27.66,2023-05-04,1683174030480,https://earthquake.usgs.gov/earthquakes/eventpage/us6000kau8
+us6000kace,"1 km ENE of Awantipur, India",earthquake,3.8,mb,33.9253,75.0264,10.0,2023-05-08,1683536292854,https://earthquake.usgs.gov/earthquakes/eventpage/us6000kace
+us7000k4iq,"25 km N of Rangāpāra, India",earthquake,4.5,mb,27.0688,92.6797,10.0,2023-05-27,1685223393057,https://earthquake.usgs.gov/earthquakes/eventpage/us7000k4iq
+us7000k4q0,"6 km NNW of Dhekiajuli, India",earthquake,4.9,mb,26.7587,92.4485,10.0,2023-05-29,1685327611480,https://earthquake.usgs.gov/earthquakes/eventpage/us7000k4q0
+us7000k89b,"22 km ENE of Bhadarwāh, India",earthquake,4.6,mb,33.0446,75.948,14.274,2023-06-13,1686689456444,https://earthquake.usgs.gov/earthquakes/eventpage/us7000k89b
+us7000k850,"23 km NE of Bhadarwāh, India",earthquake,5.2,mww,33.1191,75.9074,10.0,2023-06-13,1686643420348,https://earthquake.usgs.gov/earthquakes/eventpage/us7000k850
+us7000k99b,"23 km ENE of Bhadarwāh, India",earthquake,4.3,mb,33.0208,75.9599,10.0,2023-06-17,1687040424254,https://earthquake.usgs.gov/earthquakes/eventpage/us7000k99b
+us7000k986,"14 km SE of Kishtwār, India",earthquake,4.3,mb,33.2377,75.9002,10.0,2023-06-17,1687019133967,https://earthquake.usgs.gov/earthquakes/eventpage/us7000k986
+us6000kqna,"53 km E of Sarāhan, India",earthquake,4.3,mb,31.536,78.3517,10.0,2023-07-07,1688707253879,https://earthquake.usgs.gov/earthquakes/eventpage/us6000kqna
+us7000kgk7,"9 km ESE of Kishtwār, India",earthquake,4.2,mb,33.2711,75.8514,25.38,2023-07-10,1688948023298,https://earthquake.usgs.gov/earthquakes/eventpage/us7000kgk7
+us6000kr8m,"15 km SE of Kishtwār, India",earthquake,4.9,mb,33.2332,75.9099,27.461,2023-07-10,1688947733217,https://earthquake.usgs.gov/earthquakes/eventpage/us6000kr8m
+us7000kg5v,"24 km NNE of Nongstoin, India",earthquake,4.3,mb,25.722,91.3559,10.0,2023-07-16,1689517412031,https://earthquake.usgs.gov/earthquakes/eventpage/us7000kg5v
+us7000kgdh,"38 km ENE of Bhadarwāh, India",earthquake,4.2,mb,33.1046,76.0979,10.0,2023-07-17,1689611843404,https://earthquake.usgs.gov/earthquakes/eventpage/us7000kgdh
+us7000kh99,"11 km ESE of Jaipur, India",earthquake,4.3,mb,26.8685,75.8906,10.0,2023-07-20,1689892784949,https://earthquake.usgs.gov/earthquakes/eventpage/us7000kh99
+us6000ky67,western Xizang-India border region,earthquake,4.3,mb,30.2183,80.7013,10.0,2023-08-05,1691265851934,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ky67
+us7000kpgy,"31 km S of Tezpur, India",earthquake,4.8,mb,26.3499,92.845,35.0,2023-08-19,1692458435313,https://earthquake.usgs.gov/earthquakes/eventpage/us7000kpgy
+us7000kuka,"19 km ENE of Lāla, India",earthquake,4.8,mb,24.6464,92.7849,47.764,2023-09-09,1694254710146,https://earthquake.usgs.gov/earthquakes/eventpage/us7000kuka
+us6000lc8t,"28 km S of Goālpāra, India",earthquake,4.9,mww,25.9206,90.5798,10.0,2023-10-02,1696250715979,https://earthquake.usgs.gov/earthquakes/eventpage/us6000lc8t
+us6000lfu1,"36 km NE of Dārchulā, Nepal",earthquake,4.2,mb,30.0924,80.7774,10.0,2023-10-16,1697427700294,https://earthquake.usgs.gov/earthquakes/eventpage/us6000lfu1
+us6000lnrg,"46 km E of Bhadarwāh, India",earthquake,4.2,mb,33.0154,76.2091,16.68,2023-11-16,1700107458591,https://earthquake.usgs.gov/earthquakes/eventpage/us6000lnrg
+us6000lpkj,"100 km SSE of Hayuliang, India",earthquake,4.7,mb,27.257,96.995,10.0,2023-11-20,1700468276844,https://earthquake.usgs.gov/earthquakes/eventpage/us6000lpkj
+us7000lgyz,"48 km NW of Mawlaik, Myanmar",earthquake,4.1,mb,23.9997,94.1295,74.975,2023-12-02,1701521484704,https://earthquake.usgs.gov/earthquakes/eventpage/us7000lgyz
+us7000lh84,"9 km E of Cherrapunji, India",earthquake,4.2,mb,25.2901,91.786,46.386,2023-12-08,1702005417576,https://earthquake.usgs.gov/earthquakes/eventpage/us7000lh84
+us7000lju0,"38 km SSW of Padam, India",earthquake,4.8,mww,33.1609,76.6962,10.0,2023-12-18,1702895489554,https://earthquake.usgs.gov/earthquakes/eventpage/us7000lju0
+us6000m14v,"41 km SSW of Padam, India",earthquake,4.3,mb,33.1492,76.6507,10.0,2023-12-18,1702895231437,https://earthquake.usgs.gov/earthquakes/eventpage/us6000m14v
+us7000ljty,"31 km S of Padam, India",earthquake,5.1,mww,33.1836,76.8401,10.0,2023-12-18,1702894732984,https://earthquake.usgs.gov/earthquakes/eventpage/us7000ljty
+us7000llf2,"24 km S of Thang, India",earthquake,4.6,mb,34.7111,76.7782,34.705,2023-12-25,1703545436507,https://earthquake.usgs.gov/earthquakes/eventpage/us7000llf2
+us6000m1i0,"25 km SSW of Padam, India",earthquake,4.5,mb,33.2551,76.7872,17.945,2024-01-03,1704308896618,https://earthquake.usgs.gov/earthquakes/eventpage/us6000m1i0
+us6000m2f9,"8 km NW of Bamboo Flat, India",earthquake,4.6,mb,11.7568,92.6708,35.31,2024-01-08,1704690330301,https://earthquake.usgs.gov/earthquakes/eventpage/us6000m2f9
+us7000lsyb,"20 km SE of Lumding Railway Colony, India",earthquake,4.1,mb,25.6032,93.2892,10.0,2024-01-15,1705326154566,https://earthquake.usgs.gov/earthquakes/eventpage/us7000lsyb
+us6000m3vl,"40 km SSW of Padam, India",earthquake,4.1,mb,33.1245,76.7306,10.0,2024-01-16,1705375433611,https://earthquake.usgs.gov/earthquakes/eventpage/us6000m3vl
+us7000m09y,"34 km S of Padam, India",earthquake,4.3,mb,33.1565,76.8759,10.0,2024-02-20,1708391159441,https://earthquake.usgs.gov/earthquakes/eventpage/us7000m09y
+us7000m0vv,"32 km SSW of Padam, India",earthquake,4.3,mb,33.1787,76.8103,10.0,2024-02-22,1708621555410,https://earthquake.usgs.gov/earthquakes/eventpage/us7000m0vv
+us7000m3mf,"50 km WNW of Burang, China",earthquake,4.2,mb,30.4045,80.6613,10.0,2024-03-06,1709699108225,https://earthquake.usgs.gov/earthquakes/eventpage/us7000m3mf
+us7000m4tz,"26 km NNE of Tura, India",earthquake,4.4,mb,25.7414,90.2866,10.0,2024-03-12,1710233872678,https://earthquake.usgs.gov/earthquakes/eventpage/us7000m4tz
+us6000mk51,"20 km NNE of Basmat, India",earthquake,4.6,mb,19.4899,77.2545,10.0,2024-03-21,1710981511223,https://earthquake.usgs.gov/earthquakes/eventpage/us6000mk51
+us7000ma7x,"82 km NNW of Tezu, India",earthquake,4.5,mb,28.6316,95.9137,10.0,2024-03-31,1711871793664,https://earthquake.usgs.gov/earthquakes/eventpage/us7000ma7x
+us7000m9w5,"33 km S of Padam, India",earthquake,5.0,mww,33.1698,76.816,32.436,2024-04-04,1712246672601,https://earthquake.usgs.gov/earthquakes/eventpage/us7000m9w5
+us7000mbq5,"24 km S of Padam, India",earthquake,4.2,mb,33.2454,76.9224,28.17,2024-04-05,1712317844688,https://earthquake.usgs.gov/earthquakes/eventpage/us7000mbq5
+us7000maf3,"34 km S of Padam, India",earthquake,4.4,mb,33.1643,76.8223,10.0,2024-04-06,1712395401002,https://earthquake.usgs.gov/earthquakes/eventpage/us7000maf3
+us7000mcxf,"35 km S of Padam, India",earthquake,4.3,mb,33.1489,76.8257,45.414,2024-04-18,1713453757399,https://earthquake.usgs.gov/earthquakes/eventpage/us7000mcxf
+us7000mqqy,"35 km NW of Nongstoin, India",earthquake,4.1,mb,25.7318,91.0047,41.021,2024-05-31,1717122009465,https://earthquake.usgs.gov/earthquakes/eventpage/us7000mqqy
+us7000mr80,"4 km ESE of Nawalgarh, India",earthquake,4.0,mb,27.8429,75.3219,10.714,2024-06-08,1717870639165,https://earthquake.usgs.gov/earthquakes/eventpage/us7000mr80
+us7000mrac,"66 km NW of Itānagar, India",earthquake,4.3,mb,27.4645,93.088,39.251,2024-06-09,1717907709641,https://earthquake.usgs.gov/earthquakes/eventpage/us7000mrac
+us6000n89d,"11 km SSE of Moirāng, India",earthquake,4.6,mb,24.3949,93.8041,57.577,2024-06-26,1719409173305,https://earthquake.usgs.gov/earthquakes/eventpage/us6000n89d
+us7000mx4s,"16 km N of Kolasib, India",earthquake,4.4,mb,24.3726,92.6936,35.0,2024-07-04,1720127547022,https://earthquake.usgs.gov/earthquakes/eventpage/us7000mx4s
+us7000my69,"18 km NE of Basmat, India",earthquake,4.4,mb,19.4402,77.2915,10.0,2024-07-10,1720575892060,https://earthquake.usgs.gov/earthquakes/eventpage/us7000my69
+us7000mysm,"7 km S of Bāramūla, India",earthquake,4.4,mb,34.1455,74.3501,13.68,2024-07-12,1720767382699,https://earthquake.usgs.gov/earthquakes/eventpage/us7000mysm
+us7000n0gq,"23 km W of Padam, India",earthquake,4.1,mb,33.456,76.6373,43.578,2024-07-20,1721477099754,https://earthquake.usgs.gov/earthquakes/eventpage/us7000n0gq
+us6000nj0n,"7 km WSW of Pāndoh, India",earthquake,3.6,mb,31.6473,76.9775,10.0,2024-08-09,1723177415025,https://earthquake.usgs.gov/earthquakes/eventpage/us6000nj0n
+us6000nj06,"5 km NW of Naya Bāzār, India",earthquake,4.5,mb,27.1586,88.1937,35.0,2024-08-09,1723166830980,https://earthquake.usgs.gov/earthquakes/eventpage/us6000nj06
+us7000n826,"5 km WSW of Bāramūla, India",earthquake,4.5,mwr,34.1873,74.2881,13.738,2024-08-20,1724116946354,https://earthquake.usgs.gov/earthquakes/eventpage/us7000n826
+us7000n823,"8 km SW of Bāramūla, India",earthquake,5.1,mb,34.1613,74.2677,14.076,2024-08-20,1724116555090,https://earthquake.usgs.gov/earthquakes/eventpage/us7000n823
+us7000n8j7,"17 km NNE of Uri, India",earthquake,3.6,mb,34.2324,74.1045,10.0,2024-08-21,1724259145115,https://earthquake.usgs.gov/earthquakes/eventpage/us7000n8j7
+us7000ngj5,"34 km S of Rahā, India",earthquake,4.3,mb,25.9261,92.5119,10.0,2024-09-26,1727348447109,https://earthquake.usgs.gov/earthquakes/eventpage/us7000ngj5
+us7000nmel,"22 km NNW of Anjangaon, India",earthquake,4.4,mb,21.343,77.2016,10.0,2024-09-30,1727683618239,https://earthquake.usgs.gov/earthquakes/eventpage/us7000nmel
+us6000nyde,"17 km ESE of Udalguri, India",earthquake,4.4,mb,26.7107,92.2692,10.0,2024-10-13,1728785849478,https://earthquake.usgs.gov/earthquakes/eventpage/us6000nyde
+us7000nnml,"36 km NNE of Ziro, India",earthquake,4.7,mb,27.8841,94.0163,10.0,2024-10-28,1730120916561,https://earthquake.usgs.gov/earthquakes/eventpage/us7000nnml
+us7000nrbv,"16 km NNE of Gyalshing, India",earthquake,4.4,mb,27.4254,88.33,10.0,2024-11-12,1731400235294,https://earthquake.usgs.gov/earthquakes/eventpage/us7000nrbv
+us7000nsad,"11 km SW of Chānasma, India",earthquake,4.1,mb,23.6308,72.0385,10.0,2024-11-15,1731689136582,https://earthquake.usgs.gov/earthquakes/eventpage/us7000nsad
+us6000p7ad,"24 km N of Silchar, India",earthquake,4.2,mb,25.0441,92.7769,59.18,2024-11-23,1732383306040,https://earthquake.usgs.gov/earthquakes/eventpage/us6000p7ad
+us7000nuhz,"32 km NW of Moirāng, India",earthquake,4.3,mb,24.6737,93.5219,57.065,2024-11-27,1732711807302,https://earthquake.usgs.gov/earthquakes/eventpage/us7000nuhz
+us7000nvs3,"49 km NE of Mulugu, India",earthquake,5.0,mb,18.4471,80.3296,10.0,2024-12-04,1733277418775,https://earthquake.usgs.gov/earthquakes/eventpage/us7000nvs3
+us7000nwwm,"51 km NNW of Dhārchula, India",earthquake,4.0,mb,30.2844,80.3295,35.0,2024-12-07,1733591316129,https://earthquake.usgs.gov/earthquakes/eventpage/us7000nwwm
+us7000nz9t,"40 km ENE of Tura, India",earthquake,4.3,mb,25.6193,90.5843,10.0,2024-12-16,1734358233722,https://earthquake.usgs.gov/earthquakes/eventpage/us7000nz9t
+us7000nzs7,"107 km E of Leh, India",earthquake,4.4,mb,34.2703,78.7475,10.0,2024-12-18,1734519186485,https://earthquake.usgs.gov/earthquakes/eventpage/us7000nzs7
+us6000pfxt,"36 km NNW of Bāramūla, India",earthquake,4.3,mb,34.5055,74.1714,64.259,2024-12-27,1735313824335,https://earthquake.usgs.gov/earthquakes/eventpage/us6000pfxt
+us6000plaw,"89 km E of Leh, India",earthquake,4.3,mb,34.0562,78.5487,10.0,2025-01-20,1737398386595,https://earthquake.usgs.gov/earthquakes/eventpage/us6000plaw
+us6000plds,"27 km S of Nongstoin, India",earthquake,4.4,mb,25.2695,91.2966,10.0,2025-01-21,1737443040391,https://earthquake.usgs.gov/earthquakes/eventpage/us6000plds
+us6000plmk,"14 km NNE of Kishtwār, India",earthquake,4.2,mb,33.4365,75.8244,10.0,2025-01-22,1737565957363,https://earthquake.usgs.gov/earthquakes/eventpage/us6000plmk
+us6000pll1,"17 km SE of Lakhipur, India",earthquake,4.4,mb,24.6742,93.1241,35.0,2025-01-22,1737559666576,https://earthquake.usgs.gov/earthquakes/eventpage/us6000pll1
+us7000pc5s,"41 km SSE of Churāchāndpur, India",earthquake,4.5,mb,23.9786,93.7854,58.87,2025-02-01,1738413660066,https://earthquake.usgs.gov/earthquakes/eventpage/us7000pc5s
+us7000pcnh,"38 km ESE of Leh, India",earthquake,4.4,mb,34.0791,77.9906,10.0,2025-02-10,1739202317514,https://earthquake.usgs.gov/earthquakes/eventpage/us7000pcnh
+us7000pe5z,"10 km SSE of Nāngloi Jāt, India",earthquake,4.2,mb,28.5887,77.1025,10.0,2025-02-17,1739750812349,https://earthquake.usgs.gov/earthquakes/eventpage/us7000pe5z
+us7000pewd,"42 km S of Goālpāra, India",earthquake,4.3,mb,25.7977,90.6738,10.0,2025-02-20,1740031378563,https://earthquake.usgs.gov/earthquakes/eventpage/us7000pewd
+us6000pvpc,"5 km N of Morigaon, India",earthquake,5.3,mb,26.3002,92.3408,10.0,2025-02-26,1740603336821,https://earthquake.usgs.gov/earthquakes/eventpage/us6000pvpc
+us6000pw15,"30 km NE of Bomdila, India",earthquake,4.4,mb,27.4538,92.6469,49.904,2025-02-28,1740737145867,https://earthquake.usgs.gov/earthquakes/eventpage/us6000pw15
+us6000pyp3,"50 km SSW of Padam, India",earthquake,5.1,mww,33.0503,76.6596,10.0,2025-03-13,1741900805314,https://earthquake.usgs.gov/earthquakes/eventpage/us6000pyp3
+us6000pyqh,"20 km SW of Bomdila, India",earthquake,4.2,mb,27.145,92.2691,10.0,2025-03-14,1741912286002,https://earthquake.usgs.gov/earthquakes/eventpage/us6000pyqh
+us6000pzed,"25 km WNW of Churāchāndpur, India",earthquake,4.2,mb,24.4394,93.449,49.533,2025-03-17,1742240238228,https://earthquake.usgs.gov/earthquakes/eventpage/us6000pzed
+us6000q4rz,"101 km SSE of Hayuliang, India",earthquake,4.4,mb,27.2366,96.9662,10.0,2025-03-29,1743229504470,https://earthquake.usgs.gov/earthquakes/eventpage/us6000q4rz
+us6000q5cs,"23 km N of Rānīr Bāzār, India",earthquake,4.1,mb,24.043,91.3615,10.0,2025-04-11,1744368776066,https://earthquake.usgs.gov/earthquakes/eventpage/us6000q5cs
+us7000pubm,"72 km SE of Diplo, Pakistan",earthquake,3.9,mb,23.9314,69.9836,10.0,2025-04-22,1745344573614,https://earthquake.usgs.gov/earthquakes/eventpage/us7000pubm
+us7000pzmx,"84 km E of Leh, India",earthquake,4.3,mb,34.2004,78.4979,10.0,2025-05-02,1746210362824,https://earthquake.usgs.gov/earthquakes/eventpage/us7000pzmx
+us6000qg9r,"8 km SE of Moirāng, India",earthquake,5.1,mww,24.4467,93.8427,49.996,2025-05-27,1748377468119,https://earthquake.usgs.gov/earthquakes/eventpage/us6000qg9r
+us7000qba0,"31 km WSW of Bokākhāt, India",earthquake,4.2,mb,26.5812,93.2884,10.0,2025-07-08,1751946734019,https://earthquake.usgs.gov/earthquakes/eventpage/us7000qba0
+us7000qbqu,"8 km NNE of Jhajjar, India",earthquake,4.5,mb,28.6735,76.6889,10.0,2025-07-10,1752118488870,https://earthquake.usgs.gov/earthquakes/eventpage/us7000qbqu
+us7000qc7n,"10 km NW of Kharkhauda, India",earthquake,4.1,mb,28.9429,76.8282,10.0,2025-07-11,1752243584229,https://earthquake.usgs.gov/earthquakes/eventpage/us7000qc7n
+us6000qv9f,"38 km N of Chamba, India",earthquake,4.2,mb,32.9053,76.1506,10.0,2025-07-26,1753502407669,https://earthquake.usgs.gov/earthquakes/eventpage/us6000qv9f
+us6000r1wg,"23 km NNE of Pālampur, India",earthquake,4.1,mb,32.3157,76.638,10.0,2025-08-18,1755532712250,https://earthquake.usgs.gov/earthquakes/eventpage/us6000r1wg
+us7000qvhh,"29 km ENE of Rahā, India",earthquake,4.3,mb,26.3136,92.7974,35.0,2025-08-18,1755499172542,https://earthquake.usgs.gov/earthquakes/eventpage/us7000qvhh
+us6000r287,"39 km N of Chamba, India",earthquake,4.1,mb,32.9099,76.2043,35.0,2025-08-20,1755658100778,https://earthquake.usgs.gov/earthquakes/eventpage/us6000r287
+us7000qw56,"11 km ESE of Udalguri, India",earthquake,5.5,mww,26.7097,92.2103,29.0,2025-09-14,1757848311373,https://earthquake.usgs.gov/earthquakes/eventpage/us7000qw56
+us6000rfds,"39 km N of Pahlgām, India",earthquake,4.1,mb,34.37,75.2787,10.0,2025-09-14,1757818440585,https://earthquake.usgs.gov/earthquakes/eventpage/us6000rfds
+us6000rlfx,"10 km NE of Rājgarh, India",earthquake,4.4,mb,30.9115,77.3908,15.386,2025-10-14,1760450407728,https://earthquake.usgs.gov/earthquakes/eventpage/us6000rlfx
+us6000rvhu,"19 km S of Pīpalkoti, India",earthquake,4.3,mb,30.2518,79.4611,25.331,2025-11-30,1764478627984,https://earthquake.usgs.gov/earthquakes/eventpage/us6000rvhu
+us6000rst2,"33 km N of Chamba, India",earthquake,4.0,mb,32.8569,76.0845,18.813,2025-12-05,1764957997924,https://earthquake.usgs.gov/earthquakes/eventpage/us6000rst2
+us7000rkiw,"103 km N of Bamboo Flat, India",earthquake,4.8,mb,12.6319,92.7492,35.0,2025-12-24,1766549387901,https://earthquake.usgs.gov/earthquakes/eventpage/us7000rkiw
+us7000rktm,"27 km WNW of Rāpar, India",earthquake,4.6,mb,23.7096,70.4196,10.0,2025-12-25,1766703605553,https://earthquake.usgs.gov/earthquakes/eventpage/us7000rktm
+us7000rkwm,"14 km N of Baikunthpur, India",earthquake,4.2,mb,23.3943,82.5615,10.0,2025-12-26,1766765419195,https://earthquake.usgs.gov/earthquakes/eventpage/us7000rkwm
+us7000rl21,"12 km WNW of Dhekiajuli, India",earthquake,4.5,mb,26.7466,92.3604,41.698,2025-12-27,1766839369553,https://earthquake.usgs.gov/earthquakes/eventpage/us7000rl21
+us7000rmhe,"9 km NNW of Morigaon, India",earthquake,4.9,mww,26.326,92.3084,35.0,2026-01-04,1767566872226,https://earthquake.usgs.gov/earthquakes/eventpage/us7000rmhe
+us7000rmhd,"13 km NNE of Morigaon, India",earthquake,5.2,mb,26.3621,92.3991,41.098,2026-01-04,1767566859427,https://earthquake.usgs.gov/earthquakes/eventpage/us7000rmhd
+us7000rr7m,"92 km SSE of Hayuliang, India",earthquake,5.2,mb,27.3134,96.9254,29.916,2026-01-21,1769031785761,https://earthquake.usgs.gov/earthquakes/eventpage/us7000rr7m
+us7000rrtz,"23 km S of Goālpāra, India",earthquake,4.2,mb,25.964,90.6263,10.0,2026-01-24,1769272732515,https://earthquake.usgs.gov/earthquakes/eventpage/us7000rrtz
+us6000s5we,"15 km WNW of Tsrār Sharīf, India",earthquake,4.8,mb,33.9389,74.6227,10.0,2026-02-02,1769990753083,https://earthquake.usgs.gov/earthquakes/eventpage/us6000s5we
+us6000sa88,"12 km SE of Udalguri, India",earthquake,4.2,mb,26.6797,92.1913,41.32,2026-02-04,1770175653826,https://earthquake.usgs.gov/earthquakes/eventpage/us6000sa88
+us6000s6t5,"7 km WSW of Naya Bāzār, India",earthquake,4.4,mb,27.0951,88.1766,10.0,2026-02-05,1770324642049,https://earthquake.usgs.gov/earthquakes/eventpage/us6000s6t5
+us6000s6si,"15 km W of Gyalshing, India",earthquake,4.6,mb,27.2775,88.1055,10.0,2026-02-05,1770320368253,https://earthquake.usgs.gov/earthquakes/eventpage/us6000s6si
+us6000s757,"15 km NW of Gyalshing, India",earthquake,4.6,mb,27.381,88.1413,10.0,2026-02-07,1770469524212,https://earthquake.usgs.gov/earthquakes/eventpage/us6000s757
+us7000s0fm,"15 km W of Gyalshing, India",earthquake,4.3,mb,27.3076,88.107,10.0,2026-02-26,1772106732168,https://earthquake.usgs.gov/earthquakes/eventpage/us7000s0fm
+us7000s0ec,"12 km SW of Gyalshing, India",earthquake,4.8,mb,27.2253,88.1573,10.0,2026-02-26,1772085845847,https://earthquake.usgs.gov/earthquakes/eventpage/us7000s0ec
+us7000s13v,"42 km E of Bhadarwāh, India",earthquake,4.4,mb,32.9741,76.1687,10.0,2026-02-28,1772308555897,https://earthquake.usgs.gov/earthquakes/eventpage/us7000s13v
+us6000sgsp,"30 km E of Yairipok, India",earthquake,4.4,mb,24.7196,94.344,84.57,2026-03-17,1773729531141,https://earthquake.usgs.gov/earthquakes/eventpage/us6000sgsp
+us7000s83u,"58 km ENE of Yairipok, India",earthquake,4.2,mb,24.8382,94.6026,74.267,2026-03-18,1773807779987,https://earthquake.usgs.gov/earthquakes/eventpage/us7000s83u
+us7000s8h7,"13 km W of Naya Bāzār, India",earthquake,4.5,mb,27.1414,88.1012,10.0,2026-03-29,1774754078812,https://earthquake.usgs.gov/earthquakes/eventpage/us7000s8h7
+us6000sn31,"27 km ESE of Churāchāndpur, India",earthquake,4.4,mb,24.2348,93.9187,77.353,2026-04-06,1775503420151,https://earthquake.usgs.gov/earthquakes/eventpage/us6000sn31
+us6000sn6y,"6 km SSE of Silchar, India",earthquake,4.9,mb,24.768,92.8187,10.0,2026-04-07,1775551707692,https://earthquake.usgs.gov/earthquakes/eventpage/us6000sn6y
+us6000spdm,"46 km ENE of Bhadarwāh, India",earthquake,4.6,mb,33.0628,76.2039,10.0,2026-04-11,1775947947066,https://earthquake.usgs.gov/earthquakes/eventpage/us6000spdm
+us6000sp95,"14 km NE of Basmat, India",earthquake,4.5,mb,19.4358,77.2433,10.0,2026-04-11,1775877324100,https://earthquake.usgs.gov/earthquakes/eventpage/us6000sp95
+us6000ss01,"6 km NNW of Badarpur, India",earthquake,4.3,mb,24.9223,92.5761,10.0,2026-04-12,1775965919593,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ss01
+us6000svp7,"100 km NW of Hayuliang, India",earthquake,4.6,mb,28.8263,95.9696,10.0,2026-05-06,1778080653655,https://earthquake.usgs.gov/earthquakes/eventpage/us6000svp7
+us6000swg5,"6 km WSW of Gauripur, India",earthquake,4.4,mb,26.0613,89.8969,10.0,2026-05-09,1778317805675,https://earthquake.usgs.gov/earthquakes/eventpage/us6000swg5
+us7000sqxa,"32 km N of Pālampur, India",earthquake,4.9,mb,32.405,76.5913,10.0,2026-06-05,1780677276164,https://earthquake.usgs.gov/earthquakes/eventpage/us7000sqxa
+us7000ssem,"20 km NNE of Lakhipur, India",earthquake,4.4,mb,24.9682,93.0641,48.154,2026-06-11,1781192435593,https://earthquake.usgs.gov/earthquakes/eventpage/us7000ssem
+us7000suc2,"19 km SSE of Kakching, India",earthquake,4.5,mb,24.3478,94.0847,52.125,2026-06-18,1781796564907,https://earthquake.usgs.gov/earthquakes/eventpage/us7000suc2
+us6000t8gl,"29 km ESE of Tawang, India",earthquake,4.2,mb,27.4893,92.2066,10.0,2026-06-21,1782008695135,https://earthquake.usgs.gov/earthquakes/eventpage/us6000t8gl
+us6000t8gh,"20 km ESE of Tawang, India",earthquake,4.3,mb,27.5061,92.1189,10.0,2026-06-21,1782003200793,https://earthquake.usgs.gov/earthquakes/eventpage/us6000t8gh
+us6000t8gi,"17 km SE of Tawang, India",earthquake,4.3,mb,27.4598,92.0424,10.0,2026-06-21,1782003174610,https://earthquake.usgs.gov/earthquakes/eventpage/us6000t8gi
+us7000t0qg,"18 km W of Umarkhed, India",earthquake,4.1,mb,19.6124,77.5148,10.0,2026-07-08,1783547590648,https://earthquake.usgs.gov/earthquakes/eventpage/us7000t0qg
+us7000sz2t,"16 km SE of Parbhani, India",earthquake,4.2,mb,19.1429,76.8609,10.0,2026-07-08,1783541244884,https://earthquake.usgs.gov/earthquakes/eventpage/us7000sz2t
+us7000sztw,"45 km E of Tura, India",earthquake,4.3,mb,25.5816,90.6477,10.0,2026-07-12,1783837839304,https://earthquake.usgs.gov/earthquakes/eventpage/us7000sztw
+us6000ti9w,"61 km NE of Shi Yomi, India",earthquake,5.0,mb,28.9711,94.7507,10.0,2026-08-05,1785924369610,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ti9w
+us6000tigl,"63 km NNE of Shi Yomi, India",earthquake,4.8,mb,29.0193,94.7118,10.0,2026-08-06,1785975317595,https://earthquake.usgs.gov/earthquakes/eventpage/us6000tigl
+us6000tjd3,"32 km NNE of Trimbak, India",earthquake,3.8,mb,20.2169,73.5892,10.0,2026-08-08,1786206658059,https://earthquake.usgs.gov/earthquakes/eventpage/us6000tjd3
+us6000tjh9,"13 km ENE of Barkot, India",earthquake,4.3,mb,30.8712,78.3266,10.0,2026-08-09,1786305092899,https://earthquake.usgs.gov/earthquakes/eventpage/us6000tjh9
+us6000tlnz,"27 km N of Pālampur, India",earthquake,4.3,mb,32.3616,76.582,10.0,2026-08-18,1787062198534,https://earthquake.usgs.gov/earthquakes/eventpage/us6000tlnz
+us6000tn5r,"35 km NE of Dharamsala, India",earthquake,4.4,mb,32.4633,76.5656,10.0,2026-08-18,1787059487956,https://earthquake.usgs.gov/earthquakes/eventpage/us6000tn5r
+us7000tbvm,"18 km ESE of Sarāhan, India",earthquake,4.1,mb,31.4235,77.9654,10.0,2026-08-26,1787703407697,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tbvm
+us6000txk0,"71 km E of Thang, India",earthquake,4.5,mb,34.8522,77.5734,10.0,2026-09-25,1790337201294,https://earthquake.usgs.gov/earthquakes/eventpage/us6000txk0
+us6000tzax,"12 km E of Parbhani, India",earthquake,4.1,mb,19.2815,76.8919,9.973,2026-10-03,1791000810585,https://earthquake.usgs.gov/earthquakes/eventpage/us6000tzax
+us6000tzth,"27 km SSE of Tezpur, India",earthquake,4.6,mb,26.3936,92.868,10.0,2026-10-05,1791240821945,https://earthquake.usgs.gov/earthquakes/eventpage/us6000tzth
+us6000u0hz,"32 km NW of Bāgeshwar, India",earthquake,5.0,mb,30.0758,79.5747,19.552,2026-10-06,1791305592828,https://earthquake.usgs.gov/earthquakes/eventpage/us6000u0hz
+us6000u1f1,"9 km NNE of Uttarkāshi, India",earthquake,4.4,mb,30.8109,78.4864,20.964,2026-10-10,1791643051202,https://earthquake.usgs.gov/earthquakes/eventpage/us6000u1f1
+us6000u1nr,"38 km E of Wāngjing, India",earthquake,4.6,mb,24.6284,94.439,74.25,2026-10-12,1791768499910,https://earthquake.usgs.gov/earthquakes/eventpage/us6000u1nr
+us6000u2wp,"9 km ESE of Rāmpur, India",earthquake,4.3,mb,31.4181,77.7287,29.899,2026-10-16,1792191988801,https://earthquake.usgs.gov/earthquakes/eventpage/us6000u2wp
+us7000ttr0,"10 km SE of Khawhai, India",earthquake,4.7,mb,23.3218,93.2135,44.344,2026-10-19,1792391383292,https://earthquake.usgs.gov/earthquakes/eventpage/us7000ttr0

@@ -1,0 +1,128 @@
+event_id,osm_id,osm_type,name,amenity,distance_km,latitude,longitude
+usp000g449,7150731746,node,"State Dispensary, Nellie",clinic,7.512,26.0989523,92.3119577
+usp000g449,7537159745,node,Physiotherapy & Pain Relaxation Centre,clinic,7.173,26.1178478,92.1958196
+usp000g449,7537159750,node,Family Health Clinic,clinic,7.339,26.1214839,92.1980113
+usp000g449,7537159764,node,Spinal Life Physiotherapy Clinic,clinic,7.408,26.1233959,92.1996435
+usp000g449,7537159814,node,M G Model Hospital,hospital,7.31,26.117993,92.19398
+usp000g449,7537159845,node,Susrusa Polyclinic,clinic,7.105,26.1203481,92.2001968
+usp000g449,7537159848,node,Jagiroad Health and Service Hospital,hospital,7.367,26.1191121,92.1944842
+usp000g5jw,7150731699,node,"State Dispensary, Khetri",clinic,3.895,26.113268,92.082104
+usp000g5jw,7150731714,node,Sonapur District Hospital,hospital,7.365,26.1212135,91.9761266
+usp000g5jw,7150731795,node,"State Dispensary, Dimoria",clinic,9.047,26.1036737,92.1365073
+usp000g5jw,7150731871,node,"State Dispensary, Digaru",clinic,8.808,26.1494815,91.9771078
+usp000g5jw,12353541400,node,KMC School,school,8.602,26.1183601,91.9623083
+usp000g6mc,11285204669,node,Deliphu Public English School,school,9.733,27.0125881,92.6333801
+usp000g7c3,7669142123,node,Government Hospital,hospital,5.326,32.7729617,75.7975392
+usp000g7kp,7668961169,node,Government Hosiptal,hospital,5.758,33.4772825,75.9145534
+usp000g82u,3045063823,node,T B Hosptial,hospital,4.884,32.5617529,76.1304628
+usp000g82u,6986550290,node,"Sukhmani Hospital, Chamba",hospital,4.845,32.554941,76.1232698
+usp000g82u,6988324616,node,"District Ayurvedic Hospital, Chamba",hospital,3.722,32.568204,76.1206493
+usp000g82u,7007152171,node,"Regional Hospital, Chamba",hospital,4.477,32.558687,76.1221057
+usp000g82u,7637726853,node,Rana Hospital,hospital,3.479,32.5642672,76.1137162
+usp000g82u,12082178391,node,Government Central Primary School,school,5.244,32.5465083,76.0564203
+usp000g82u,302432572,way,District Civil Hosptial,hospital,4.516,32.5587958,76.1227811
+usp000g81k,7153254938,node,"State Dispensary, Dorakohora",clinic,7.866,26.293048,91.7138738
+usp000g81k,7153255073,node,"State Dispensary, Dumunichowki",clinic,5.335,26.3491706,91.8184931
+usp000g81k,7153255151,node,"State Dispensary, Kurua",clinic,8.716,26.2352212,91.8234566
+usp000g8rc,3895481655,node,Shanti India Tutorial School,school,2.623,24.7002951,84.9898978
+usp000g8rc,3900025322,node,Verma,clinic,2.975,24.69823,84.9931586
+usp000g8rc,3920273527,node,Unnamed,hospital,8.88,24.7366042,85.0432321
+usp000g8rc,3920276434,node,Sujata Academy,school,8.854,24.7362748,85.0431255
+usp000g8rc,3937620807,node,Unnamed,clinic,0.966,24.7041094,84.973272
+usp000g8rc,3937621851,node,Buddha Homeopathic Clinic,clinic,2.317,24.6948899,84.9855611
+usp000g8rc,3947848300,node,Mahabodhi Vidyapeeth,school,2.257,24.6900939,84.9820895
+usp000g8rc,3947849043,node,Shechen Medical Centre,clinic,2.482,24.6843076,84.9789776
+usp000g8rc,3947849444,node,S.T.M.G. public school,school,2.21,24.6901616,84.9815677
+usp000g8rc,3965247726,node,Bhuripalo Hospital,hospital,1.738,24.6967871,84.9802141
+usp000g8rc,6950263842,node,Haddy Hospital and Art Center,hospital,9.281,24.7826045,84.9878418
+usp000g8rc,6950454203,node,"Buddha Nursing Home, Bodh Bazar",clinic,3.09,24.6944555,84.9934365
+usp000g8rc,6956548903,node,Mateshwari Nursing Home,clinic,8.193,24.7755009,84.9696189
+usp000g8rc,6967534767,node,Al-Zahir Navjeevan Hospital and Reasearch Center,hospital,9.941,24.7863888,84.9964946
+usp000g8rc,6968062236,node,Gautam Patho Lab,clinic,9.131,24.782067,84.9840975
+usp000g8rc,7531524420,node,Shyama Physiotherapy Centre,clinic,9.801,24.787561,84.9873175
+usp000g8rc,7531524437,node,Shishu Care Clinic,clinic,9.833,24.7865974,84.9923476
+usp000g8rc,7531524448,node,Jeevak Advance Children's Clinic,clinic,9.823,24.7880852,84.9858412
+usp000g8rc,11417199572,node,Bodhi Tree Volunteers',school,2.522,24.6898793,84.985101
+usp000g8rc,11688366143,node,Sunday school - Ratti Bigha,school,3.941,24.7054709,85.0028296
+usp000g8rc,11688366151,node,Karuna Health Clinic,clinic,3.759,24.6998441,85.0011312
+usp000g8rc,11688366156,node,Niranjana Public Welfare School,school,4.009,24.6946659,85.0028536
+usp000g8rc,11688366162,node,Kompozion Hohmando School,school,4.492,24.6913236,85.0068861
+usp000g8rc,11688366163,node,Royal Academy,school,4.098,24.7090534,85.0038203
+usp000g8rc,11688366164,node,"Govt. Middle School, Ratibigha",school,4.249,24.7085934,85.0054343
+usp000g8rc,11688366167,node,Vidya Niketan School Ganga Bigha,school,4.942,24.7114548,85.0118015
+usp000g8rc,11688366168,node,PanchayatBhaawan,school,4.995,24.7121004,85.0121841
+usp000g8rc,11688400772,node,"+2 High School Bodhgaya, Gaya",school,3.712,24.7138801,84.998339
+usp000g8rc,11688400773,node,Malone High School,school,3.769,24.7143431,84.9987544
+usp000g8rc,11688400776,node,Prathmik Vidyalaya Dahariya Bigha,school,3.241,24.7106018,84.9946594
+usp000g8rc,11688400777,node,Sainik academy,school,3.27,24.7105491,84.9949752
+usp000g8rc,11688400779,node,Gyan Bharti Residential complex,school,2.813,24.7125943,84.9892865
+usp000g8rc,11688400785,node,"Boddhgaya International Sati School, Sati Arama",school,2.718,24.6921318,84.9886101
+usp000g8rc,11688400786,node,Prajna Vihar School,school,2.586,24.6922743,84.9872503
+usp000g8rc,11688400789,node,Rajkiya Prathamik Vidyalaya Bodhgaya,school,2.923,24.6969094,84.9923913
+usp000g8rc,11688400793,node,Ansh Science Classes,school,2.54,24.6880775,84.9839335
+usp000g8rc,11688400796,node,Devanti Daphne Bodhibhavan Educational trust,school,2.755,24.6905191,84.9881649
+usp000g8rc,11690490258,node,Prajna Vihar School,school,2.654,24.6920336,84.9878708
+usp000g8rc,11690490259,node,"Buddhagaya International Sati School, Sati Arama",school,2.719,24.6921774,84.988644
+usp000g8rc,11690490262,node,BDM Public School,school,3.305,24.6861339,84.9916665
+usp000g8rc,11690535269,node,Kidzee Bodhgaya,school,2.01,24.6886072,84.9773603
+usp000g8rc,11690535278,node,Mahaprajapati School,school,3.318,24.6741475,84.9757914
+usp000g8rc,11690535283,node,Project Kanya High School Bodhgaya,school,3.127,24.7022823,84.9949536
+usp000g8rc,11690535284,node,Government Hospitals,hospital,3.079,24.7013439,84.9944737
+usp000g8rc,11690535295,node,Netra Jyoti Eye Hospital Bodhgaya,hospital,2.775,24.6983859,84.9911784
+usp000g8rc,11698795437,node,Global hospital,hospital,7.841,24.7725198,84.9639518
+usp000g8rc,11698795438,node,multicare homeopathy store and clinic,hospital,7.816,24.7722938,84.9639647
+usp000g8rc,12215583001,node,Unnamed,school,4.824,24.7025052,84.9162474
+usp000g8rc,13072487902,node,Amda Peace Clinic - Mother & Child Care Center,clinic,2.457,24.6914334,84.9853574
+usp000g8rc,13072517879,node,Komyo Free Medical Center,clinic,2.302,24.6918813,84.9838796
+usp000g8rc,159134556,way,Anugrah Narayan Magadh Medical College and Hospital,hospital,7.778,24.7718476,84.9599191
+usp000g8rc,312565884,way,D.A.V. Public School,school,4.081,24.7386606,84.9658856
+usp000g8rc,312572471,way,Unnamed,fire_station,3.967,24.7171427,84.9995608
+usp000g8rc,314390192,way,ITI College,school,8.033,24.7617463,85.0087152
+usp000g8rc,326327534,way,Unnamed,hospital,2.926,24.6979289,84.9926118
+usp000g8rc,332406603,way,Unnamed,hospital,2.34,24.6942642,84.9855442
+usp000g8rc,382881297,way,Param Gyan Niketan,school,8.279,24.7700846,84.9971708
+usp000g8rc,390635606,way,Anand Vidya Peeth School,school,2.338,24.6973906,84.9865799
+usp000g8rc,391366655,way,Unnamed,school,2.676,24.7024203,84.9904902
+usp000g8rc,704625725,way,Bodhi Tree School Bodhgaya,school,5.076,24.6575662,84.9755337
+usp000g8rc,1424099220,way,Unnamed,school,6.349,24.7570031,84.9471135
+usp000g8rc,1425566689,way,Unnamed,school,7.817,24.7675423,84.991984
+usp000g8rc,1431996079,way,Unnamed,school,4.406,24.7211113,85.0022125
+usp000g8rc,1432288387,way,Unnamed,school,7.889,24.7600105,85.0089678
+usp000gddk,7047501638,node,Zore Bal Hospital,hospital,6.611,17.7030286,74.1585463
+usp000gddk,7051715561,node,Pooja Nursing Home,clinic,6.208,17.6998205,74.16482
+usp000gddk,7055076146,node,Mauli Hospital (Rahimatpur),hospital,6.317,17.7003526,74.1584236
+usp000gddk,7066505745,node,Shrirang Nursing Home,clinic,6.69,17.7037453,74.1585396
+usp000gddk,7069814045,node,Dhananjay Hospital and Research Centre Koregaon,hospital,6.47,17.7019644,74.171315
+usp000gddk,7226576014,node,"Government Hospital, Rahimatpur",hospital,7.061,17.5898036,74.200725
+usp000gddk,7226576071,node,"Rural Hospital, Koregaon",hospital,5.524,17.6936339,74.1681085
+usp000gddk,7637889846,node,Dr. Kshirsagar Hospital,hospital,6.049,17.697906,74.158341
+usp000gddk,7637889872,node,Bhosale Hospital,hospital,6.565,17.7025992,74.1584585
+usp000gddk,7637889899,node,Patil Hospital,hospital,6.678,17.7035785,74.1580749
+usp000gddk,7637889903,node,Indira Hospital,hospital,6.551,17.7023871,74.1742446
+usp000gddk,7637889906,node,Dhanvantari Hospital,hospital,6.345,17.701047,74.167233
+usp000gek6,4194985026,node,Sarmoli Primary School,school,8.538,30.0796791,80.2376397
+usp000gek6,8581805782,node,Primary school munshyari,school,8.16,30.0672602,80.2401697
+usp000gh26,716343588,node,"Government High School, Mandah",school,8.72,32.530361,76.4520472
+usp000gh63,7226576038,node,"Rural Hospital, Patan",hospital,7.032,17.3778915,73.8943898
+usp000gh63,7637889963,node,Barge Hospital,hospital,7.28,17.3750995,73.8959771
+usp000gh63,10264442280,node,New English School,school,6.06,17.4707084,73.9607001
+usp000gh63,10264484718,node,Z P Primary School,school,6.704,17.4735799,73.9660264
+usp000gh63,10264499914,node,Government Hospital Vajaroshi,hospital,6.737,17.4742294,73.9659031
+usp000gjcs,7165794738,node,Government Hospital Jira,hospital,9.812,21.2370818,71.088448
+usp000g3dn,3940075845,node,Basic Health Unit Manhala,hospital,9.36,31.52586,74.5436797
+usp000g3dn,13526574807,node,Govt Primary School Manhala Kalan,school,9.908,31.5329467,74.5414226
+usp000g3dn,771038006,way,Govt High School,school,8.085,31.4503756,74.7044745
+usp000g3dn,1467814810,way,Govt Primry School Manhala Kalan,school,9.903,31.532901,74.541453
+usp000g3dn,1474691456,way,GGHS School Manhala,school,9.618,31.5291721,74.5425432
+usp000g3dn,1474702455,way,Govt High School Manhala,school,9.649,31.5321309,74.5440148
+usp000g3dn,1474749038,way,Govt Primry School Manhala Khurd,school,9.151,31.5260935,74.5462453
+usp000g3dn,1474749039,way,Besic Health Unit Manhala,hospital,9.339,31.5259301,74.5439583
+usp000g3dn,1474749050,way,TCF Middel Girls School Manhala,school,8.929,31.5249909,74.5482255
+usp000g3dn,1474749056,way,TCF Boy School Manhala,school,8.612,31.5232879,74.5509823
+usp000g3dn,1474749071,way,EFA School Manhala,school,8.628,31.521461,74.5498034
+usp000gbcv,7668961149,node,Government Hospital,hospital,8.526,33.4899758,75.8543014
+usp000gbcv,7668961169,node,Government Hosiptal,hospital,2.791,33.4772825,75.9145534
+usp000gbyp,539312378,way,جنرل ہسپتال,hospital,7.077,34.5874644,73.9135438
+usp000gcrk,5187607837,node,District Hospital,hospital,7.715,28.7967948,95.910334
+usp000gcrk,1049504822,way,JNV Anini,school,5.824,28.7959291,95.8834979
+usp000gcrk,1062738709,way,Govt. Primary School,school,9.235,28.8088097,95.9345704

@@ -1,0 +1,64 @@
+# Environment variables – NEVER commit these
+.env
+*.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# SQLite database files
+*.db
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+# Uploaded user files
+backend/uploads/
+
+# Frontend dependencies and build files
+node_modules/
+frontend/dist/
+
+# Local source backup
+frontend/src_backup/
+# Build diagnostics
+frontend/build-error.txt
+
+# Environment and secrets
+*.pem
+*.key.env
+.env.*
+backend/.env
+backend/.env.*
+backend/*.db
+backend/*.db-*
+backend/__pycache__/
+**/__pycache__/
+frontend/node_modules/
+frontend/dist/
+.venv/
+venv/

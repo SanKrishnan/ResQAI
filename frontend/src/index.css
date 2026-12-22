@@ -1,0 +1,509 @@
+@import "tailwindcss";
+
+/* ════════════════════════════════════════════════════════════════════════════
+   ResQAI — Premium Light Theme Design Tokens
+   All component colours derive from these tokens.
+   To switch a colour sitewide, change it here only.
+════════════════════════════════════════════════════════════════════════════ */
+@theme {
+  /* ── Page surfaces ─────────────────────────────────────────────────── */
+  --color-surface-page:    #F8FAFC;   /* main page background            */
+  --color-surface-card:    #FFFFFF;   /* card / panel background         */
+  --color-surface-subtle:  #F1F5F9;   /* table headers, input bg         */
+  --color-surface-hover:   #EFF6FF;   /* row hover, nav hover            */
+
+  /* ── Borders ───────────────────────────────────────────────────────── */
+  --color-border:          #E2E8F0;   /* default border                  */
+  --color-border-strong:   #CBD5E1;   /* stronger dividers               */
+  --color-border-focus:    #2563EB;   /* focus ring                      */
+
+  /* ── Brand ─────────────────────────────────────────────────────────── */
+  --color-brand:           #2563EB;   /* primary Royal Blue              */
+  --color-brand-dark:      #1D4ED8;   /* hover / active state            */
+  --color-brand-light:     #EFF6FF;   /* tinted background               */
+  --color-brand-muted:     #BFDBFE;   /* subtle tint                     */
+  --color-accent:          #06B6D4;   /* Cyan accent                     */
+  --color-accent-light:    #CFFAFE;   /* Cyan tinted background          */
+
+  /* ── Text ──────────────────────────────────────────────────────────── */
+  --color-text-primary:    #0F172A;   /* headings, dark navy             */
+  --color-text-body:       #475569;   /* body / paragraph text           */
+  --color-text-muted:      #94A3B8;   /* captions, placeholders          */
+  --color-text-disabled:   #CBD5E1;
+
+  /* ── Sidebar ───────────────────────────────────────────────────────── */
+  --color-sidebar-bg:      #FFFFFF;
+  --color-sidebar-border:  #E2E8F0;
+  --color-sidebar-active:  #EFF6FF;
+  --color-sidebar-text:    #64748B;
+  --color-sidebar-text-active: #1D4ED8;
+
+  /* ── Status / Semantic ─────────────────────────────────────────────── */
+  --color-success:         #10B981;
+  --color-success-bg:      #ECFDF5;
+  --color-success-border:  #A7F3D0;
+  --color-warning:         #F59E0B;
+  --color-warning-bg:      #FFFBEB;
+  --color-warning-border:  #FDE68A;
+  --color-danger:          #EF4444;
+  --color-danger-bg:       #FEF2F2;
+  --color-danger-border:   #FECACA;
+  --color-info:            #06B6D4;
+  --color-info-bg:         #ECFEFF;
+  --color-info-border:     #A5F3FC;
+
+  /* ── Typography ────────────────────────────────────────────────────── */
+  --font-sans: 'Inter', 'Segoe UI', system-ui, sans-serif;
+}
+
+/* ════════════════════════════════════════════════════════════════════════════
+   Base reset
+════════════════════════════════════════════════════════════════════════════ */
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  background-color: #F8FAFC;
+  color: #475569;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ════════════════════════════════════════════════════════════════════════════
+   Scrollbar — light
+════════════════════════════════════════════════════════════════════════════ */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track  { background: #F1F5F9; }
+::-webkit-scrollbar-thumb  { background: #CBD5E1; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #2563EB; }
+
+/* ════════════════════════════════════════════════════════════════════════════
+   Card
+════════════════════════════════════════════════════════════════════════════ */
+.card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(15,23,42,0.06), 0 1px 2px rgba(15,23,42,0.04);
+}
+
+.card-hover {
+  transition: border-color 0.2s, box-shadow 0.2s, transform 0.15s;
+}
+.card-hover:hover {
+  border-color: #BFDBFE;
+  box-shadow: 0 4px 16px rgba(37,99,235,0.10), 0 1px 4px rgba(15,23,42,0.06);
+  transform: translateY(-1px);
+}
+
+/* ════════════════════════════════════════════════════════════════════════════
+   Buttons
+════════════════════════════════════════════════════════════════════════════ */
+.btn-primary {
+  background: #2563EB;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 18px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.15s, box-shadow 0.15s, transform 0.1s;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  box-shadow: 0 1px 3px rgba(37,99,235,0.3);
+}
+.btn-primary:hover  {
+  background: #1D4ED8;
+  box-shadow: 0 4px 12px rgba(37,99,235,0.35);
+}
+.btn-primary:active  { transform: scale(0.98); }
+.btn-primary:disabled { opacity: 0.5; cursor: not-allowed; box-shadow: none; }
+
+.btn-secondary {
+  background: #FFFFFF;
+  color: #475569;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  padding: 8px 18px;
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s, background 0.15s;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.btn-secondary:hover {
+  border-color: #2563EB;
+  color: #2563EB;
+  background: #EFF6FF;
+}
+
+.btn-danger {
+  background: #FEF2F2;
+  color: #EF4444;
+  border: 1px solid #FECACA;
+  border-radius: 8px;
+  padding: 8px 18px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.btn-danger:hover {
+  background: #FEE2E2;
+  border-color: #FCA5A5;
+}
+
+/* ════════════════════════════════════════════════════════════════════════════
+   Form controls
+════════════════════════════════════════════════════════════════════════════ */
+.input {
+  width: 100%;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: #0F172A;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.input::placeholder { color: #94A3B8; }
+.input:focus {
+  border-color: #2563EB;
+  box-shadow: 0 0 0 3px rgba(37,99,235,0.12);
+}
+.input:hover:not(:focus) { border-color: #CBD5E1; }
+
+.label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 6px;
+}
+
+select.input option {
+  background: #FFFFFF;
+  color: #0F172A;
+}
+
+/* ════════════════════════════════════════════════════════════════════════════
+   Badges — light theme: solid tinted backgrounds, saturated text
+════════════════════════════════════════════════════════════════════════════ */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 10px;
+  border-radius: 20px;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+.badge-critical { background: #FEF2F2; color: #DC2626; border: 1px solid #FECACA; }
+.badge-high     { background: #FFF7ED; color: #EA580C; border: 1px solid #FED7AA; }
+.badge-medium   { background: #FFFBEB; color: #D97706; border: 1px solid #FDE68A; }
+.badge-low      { background: #ECFDF5; color: #059669; border: 1px solid #A7F3D0; }
+.badge-info     { background: #ECFEFF; color: #0891B2; border: 1px solid #A5F3FC; }
+.badge-pending  { background: #FFFBEB; color: #D97706; border: 1px solid #FDE68A; }
+.badge-success  { background: #ECFDF5; color: #059669; border: 1px solid #A7F3D0; }
+.badge-warning  { background: #FFF7ED; color: #EA580C; border: 1px solid #FED7AA; }
+.badge-default  { background: #F8FAFC; color: #64748B; border: 1px solid #E2E8F0; }
+
+/* ════════════════════════════════════════════════════════════════════════════
+   Table — light theme
+════════════════════════════════════════════════════════════════════════════ */
+.table-container { overflow-x: auto; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+thead th {
+  padding: 11px 16px;
+  text-align: left;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  color: #64748B;
+  background: #F8FAFC;
+  border-bottom: 1px solid #E2E8F0;
+}
+
+tbody tr {
+  border-bottom: 1px solid #F1F5F9;
+  transition: background 0.1s;
+}
+tbody tr:last-child { border-bottom: none; }
+tbody tr:hover { background: #EFF6FF; }
+
+tbody td {
+  padding: 12px 16px;
+  color: #374151;
+  vertical-align: middle;
+}
+
+/* ════════════════════════════════════════════════════════════════════════════
+   Animations
+════════════════════════════════════════════════════════════════════════════ */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes pulse-soft {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.45; }
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.animate-fade-in    { animation: fadeIn 0.25s ease-out; }
+.animate-pulse-soft { animation: pulse-soft 2s ease-in-out infinite; }
+.animate-spin       { animation: spin 0.75s linear infinite; }
+
+/* ════════════════════════════════════════════════════════════════════════════
+   Recharts — light theme overrides
+════════════════════════════════════════════════════════════════════════════ */
+.recharts-tooltip-wrapper .recharts-default-tooltip {
+  background: #FFFFFF !important;
+  border: 1px solid #E2E8F0 !important;
+  border-radius: 8px !important;
+  box-shadow: 0 4px 12px rgba(15,23,42,0.1) !important;
+}
+.recharts-cartesian-axis-tick text {
+  fill: #94A3B8 !important;
+  font-size: 12px !important;
+}
+.recharts-legend-item-text { color: #64748B !important; }
+.recharts-cartesian-grid-horizontal line,
+.recharts-cartesian-grid-vertical   line { stroke: #F1F5F9 !important; }
+/* Leaflet interactive map */
+.leaflet-container {
+  width: 100%;
+  z-index: 1;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 10px;
+}
+
+.leaflet-popup-content {
+  color: #0F172A;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.leaflet-popup-content p {
+  margin: 4px 0;
+}
+
+.leaflet-control-zoom a {
+  color: #0F172A !important;
+}
+/* =========================================================
+   ResQAI RESPONSIVE DESIGN
+   Mobile | Tablet | Laptop | Desktop
+========================================================= */
+
+/* Prevent horizontal overflow */
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+img,
+video,
+canvas,
+svg {
+  max-width: 100%;
+}
+
+/* Responsive media and form controls */
+input,
+select,
+textarea,
+button {
+  max-width: 100%;
+}
+
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+/* Tables remain scrollable on smaller screens */
+.table-container {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.table-container table {
+  min-width: 600px;
+}
+
+/* Cards adapt to available width */
+.card {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+/* Maps */
+.leaflet-container {
+  width: 100%;
+  max-width: 100%;
+  min-height: 250px;
+}
+
+/* Charts */
+.recharts-responsive-container {
+  max-width: 100%;
+}
+
+/* Tablet: 768px and below */
+@media (max-width: 768px) {
+  html {
+    font-size: 14px;
+  }
+
+  .card {
+    border-radius: 10px;
+  }
+
+  .btn-primary,
+  .btn-secondary,
+  .btn-danger {
+    min-height: 40px;
+    justify-content: center;
+  }
+
+  .input {
+    min-height: 42px;
+    font-size: 16px;
+  }
+
+  thead th {
+    padding: 10px;
+    font-size: 10px;
+  }
+
+  tbody td {
+    padding: 10px;
+  }
+}
+
+/* Mobile: 480px and below */
+@media (max-width: 480px) {
+  html {
+    font-size: 14px;
+  }
+
+  body {
+    min-width: 320px;
+  }
+
+  .card {
+    border-radius: 8px;
+  }
+
+  .btn-primary,
+  .btn-secondary,
+  .btn-danger {
+    padding: 9px 12px;
+    font-size: 13px;
+  }
+
+  .input {
+    padding: 10px 12px;
+  }
+
+  .label {
+    font-size: 12px;
+  }
+
+  .badge {
+    font-size: 10px;
+    padding: 3px 8px;
+  }
+
+  .table-container table {
+    min-width: 550px;
+  }
+
+  .leaflet-container {
+    min-height: 220px;
+  }
+
+  .recharts-cartesian-axis-tick text {
+    font-size: 10px !important;
+  }
+}
+
+/* Large desktop screens */
+@media (min-width: 1440px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+/* Touch device improvements */
+@media (hover: none) and (pointer: coarse) {
+  button,
+  a,
+  input,
+  select {
+    touch-action: manipulation;
+  }
+
+  .btn-primary,
+  .btn-secondary,
+  .btn-danger {
+    min-height: 44px;
+  }
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
